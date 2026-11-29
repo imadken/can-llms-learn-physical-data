@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "archive": {
+    "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-readiness/readiness-review.tar.gz",
+    "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/13/132424fba0238a97d995ed7d94ef62e4c56f153df419406493bf6a2a4b3ff68f",
+    "sha256": "132424fba0238a97d995ed7d94ef62e4c56f153df419406493bf6a2a4b3ff68f",
+    "stored_sha256": "132424fba0238a97d995ed7d94ef62e4c56f153df419406493bf6a2a4b3ff68f",
+    "bytes": 680490,
+    "stored_bytes": 680490,
+    "codec": "none",
+    "mount": {
+      "mount_point": "/mnt/Sirius",
+      "source": "//10.12.20.200/Sirius",
+      "filesystem": "cifs"
+    }
+  },
+  "source_bundle_verified": true,
+  "source_bundle_prerequisite": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "readiness_snapshot_commit": "c0a312e79b4e91c5a04de9636be915a9eaa2187b",
+  "implementation_commit": "4183ae26094928dcc192b913953396628ad17088",
+  "members_verified": 127,
+  "production_launched": false,
+  "local_compatibility_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-readiness/readiness-review.tar.gz"
+}
