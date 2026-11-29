@@ -1,0 +1,66 @@
+{
+  "source": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/external/libero-official/libero/libero/init_files/libero_goal",
+  "tasks": [
+    {
+      "task": "open_the_middle_drawer_of_the_cabinet",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "open_the_top_drawer_and_put_the_bowl_inside",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_bowl_on_the_plate",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_bowl_on_the_stove",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_bowl_on_top_of_the_cabinet",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_cream_cheese_in_the_bowl",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_wine_bottle_on_the_rack",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "put_the_wine_bottle_on_top_of_the_cabinet",
+      "rows": 50,
+      "state_width": 79
+    },
+    {
+      "task": "turn_on_the_stove",
+      "rows": 50,
+      "state_width": 79
+    }
+  ],
+  "maximum_state_width": 79,
+  "production_launched": false,
+  "retained_integration_trace": {
+    "path": "artifacts/stage1-v2-20261121/S_rollouts/task00_entry00.npz",
+    "key": "integration_states",
+    "shape": [
+      165,
+      390
+    ]
+  },
+  "forecast_state_width": 390
+}

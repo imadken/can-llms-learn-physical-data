@@ -1,0 +1,49 @@
+{
+  "recorded_at_utc": "2026-11-29T20:47:40.953371+00:00",
+  "storage_implementation_commit": "92074cd4608c5f1e1ac1002784f1c2df47af5e10",
+  "checks": [
+    {
+      "command": "python3 scripts/stage2.py storage-test --all",
+      "status": "passed",
+      "tests": 43,
+      "evidence": "storage_tests.log"
+    },
+    {
+      "command": "PYTHONPATH=src uv run --no-project --no-config <pinned-python> -m pytest -q tests/test_stage2_storage.py -k peak_accounting",
+      "status": "passed",
+      "tests": 1,
+      "purpose": "Rechecked final additional NAS metadata accounting after the full suite."
+    },
+    {
+      "command": "PYTHONPATH=src uv run --no-project --no-config <pinned-python> -m ruff check src tests scripts",
+      "status": "passed",
+      "evidence": "storage_lint.log"
+    },
+    {
+      "command": "PYTHONPATH=src uv run --no-project --no-config <pinned-python> -m ruff format --check src tests scripts",
+      "status": "passed",
+      "evidence": "storage_format.log"
+    },
+    {
+      "command": "python3 scripts/stage2.py storage-validate-native",
+      "status": "passed",
+      "evidence": "storage_native_validation.json"
+    },
+    {
+      "command": "python3 scripts/stage2.py storage-validate-native --multimodal",
+      "status": "passed",
+      "evidence": "storage_native_multimodal_validation.json"
+    },
+    {
+      "command": "sg labuser: TieredStore.local + SHA256 + CPU torch.load + cleanup",
+      "status": "passed",
+      "evidence": "storage_live_staging.json"
+    }
+  ],
+  "no_production_experiments_launched": true,
+  "native_optimizer_updates": 0,
+  "tests_use_cpu_and_synthetic_small_models": true,
+  "nas_outage_simulated_without_unmounting_live_share": true,
+  "remaining_validation": "Full native production controller/trainer/transfer/resource validation remains part of interrupted Stage 2 preparation.",
+  "test_log_normalization": "Trailing whitespace only; original retained in .runtime/stage2-storage-tests.log."
+}

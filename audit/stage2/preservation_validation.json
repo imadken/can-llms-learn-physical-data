@@ -1,0 +1,165 @@
+{
+  "protected_files": {
+    ".gitignore": {
+      "sha256": "39cebfef0b23eb0f79a7f70eb9f0a28083525a3e062b21d9aace3c5e22f8df93",
+      "unchanged": true
+    },
+    "RSS_2027_Codex_Supervision_Package.zip": {
+      "sha256": "041431ea95806b9a7f12f7be4b64cce1f7e8d4b22669cbd8a0b85b6ac3a0aa9c",
+      "unchanged": true
+    },
+    "RESEARCH_LOCK.json": {
+      "sha256": "a1e95419a036e60d84fbf23da294d1e2ecf844c5ad186d3f337ac889522b44d3",
+      "unchanged": true
+    },
+    "PACKAGE_MANIFEST.json": {
+      "sha256": "18720c3fbf7130f7754421cbe660489ba1bc7830494577ba70fea0bd6a24a386",
+      "unchanged": true
+    }
+  },
+  "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "stage1_scientific_documents_and_evidence_unchanged": true,
+  "migrated_path_checks": [
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_101_u0250.pt",
+      "sha256": "ef4d5fe6fac3335136286e0e11bb52eb53b763ef632a9f4d8945e6bd9b7a8383",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_101_u0500.pt",
+      "sha256": "445dba6cfdfe1fd9be5a471879f27852b4f1c3f537b369310d6c46666367bcad",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_101_u0750.pt",
+      "sha256": "3d65fe31e86a23287f72c9632815e229b70217ea99945b4ab92ef3ab9c5edcfb",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_101_u1000.pt",
+      "sha256": "c1422a24b39c5fd2b013d35cc72826edb0349c2548024f7e43ec719057e8a193",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_202_u0250.pt",
+      "sha256": "e11e639dab48c3760f044ef4b2d9c5b51f6ac1bbe700de795caefaf069d15dd5",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_202_u0500.pt",
+      "sha256": "36dc4c8ba0e6575cd1ff8b1ad6b17ca167951eb11a41c3d1012024b8a3a61240",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_202_u0750.pt",
+      "sha256": "2558a558ac4ff0da0cf78b6cba9cc3f2c69df2a08f04e2d4015d8e22d510fdd9",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_202_u1000.pt",
+      "sha256": "1c7bbb41327f0d9db960be395657027cc3919e8d5f116ae66f2d47eafd039604",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_101_u0250.pt",
+      "sha256": "678f293ab059a1c3babca3b552713ee4a9d95ede9d1b7d48ad9f0020a6ce1989",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_101_u0500.pt",
+      "sha256": "68051260531fd963596a12c85a63dc201bc9e5a7467bea048d6935f86387a6e1",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_101_u0750.pt",
+      "sha256": "120ae855a57dad34d444463cbd3f391e14e5f9732392ce99b9ad439a136f7468",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_101_u1000.pt",
+      "sha256": "b530c2493adbe43f94d0270792ac3f02604ff8195718c3850273ae0868c4222c",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_202_u0250.pt",
+      "sha256": "513d0c5ff7a60cf95d808a0a6f9ef9acd55e1cffbf7708fbc6bc675781f77c65",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_202_u0500.pt",
+      "sha256": "918ae8eb6798ed8d90b601c87a6753f1257639ad819201856a1272fd83aa19f9",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_202_u0750.pt",
+      "sha256": "8ff055d61c5e6bb0d35d54a4188b9bc8e7231cb0c80aaac0b6e24425311eb9d9",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/K_202_u1000.pt",
+      "sha256": "0d387954592804abb8731c85a93464c456240827b721f7de7c93c323d8a95df0",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_101_u0250.pt",
+      "sha256": "ca468f5c34efa309e0b20e1800926b3e93ebf2c1922f133dd22ee62263b19fd0",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_101_u0500.pt",
+      "sha256": "4ff1605a5c3c597abe323e75a59ed588c78851068ff8d052cc318e91341fd364",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_101_u0750.pt",
+      "sha256": "0071a6da45b109ee3e00a9854f5c21edee65cea985183b732e003c37088931da",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_101_u1000.pt",
+      "sha256": "f52bdb342bb8b1d8df6989cc9822879c5405e95698f67b28f1be42c674eb89ca",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_202_u0250.pt",
+      "sha256": "e55d2ff24d2190461365308ced3239bd944282967f5f9051ba804a14d260b6bd",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_202_u0500.pt",
+      "sha256": "10c651f949cd1124c30a05b588257f726307c89cb55e5b0cf47f1b35f1dc480a",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_202_u0750.pt",
+      "sha256": "950db7cb47dee629e42e58b3583c5f7074d965f06c9983e837ed2f5a64427abc",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_202_u1000.pt",
+      "sha256": "c84719e93da97a1a85b6c30af7d357ac882fcce6f7fd684d0f8ea66b3dbda4ce",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/S_303_u5000.pt",
+      "sha256": "4d6324fc0fc53f479ac5ee803652032f60182bcaa90c8d59cee705233c407c21",
+      "legacy_symlink_matches_registry": true
+    },
+    {
+      "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/bundles/rss_stage1_review_20261121.tar.gz",
+      "sha256": "d4483cab111dd0220e880aa04a94ffbb7d013c7781a56824b904f285fba09cd1",
+      "legacy_symlink_matches_registry": true
+    }
+  ],
+  "validation_scope": "All bytes were independently SHA256-verified during migration; final check verifies compatibility links and unchanged historical manifests.",
+  "production_launched": false,
+  "research_lock_and_package_manifest_verification": "passed",
+  "research_lock_verified_files": {
+    "README.md": "018d3a159d599c497878efa955d7d8814086b4cf399346f082e381ba8eec255e",
+    "research/STAGE1_SCOPE_AND_CLAIMS.md": "f038be131cfd5abe92afd44708b32389bc88004e7c99537d9ba59607467a367a",
+    "research/PRELIMINARY_PROTOCOL.md": "2833e970c0750457f817463b06b13e9d40003ec6253ba96375e23f6b4d249c51",
+    "research/REVIEWER_OBJECTIONS.md": "97bb025f13816d9126fa000e73e38e1952034f638b284a88ec9624b126e716a1",
+    "configs/preliminary_locked.json": "2595203623e1d584517b9cf6428d4e4af3f4c19f8a062cc9ce051f64fee17edb",
+    "prompts/CODEX_PRELIMINARIES.txt": "fcd7c3f71b44f8791d83115d54e2af47317974350cf1fb5d946c4bc1424a19c2"
+  }
+}

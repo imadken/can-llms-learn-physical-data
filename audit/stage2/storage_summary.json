@@ -1,0 +1,42 @@
+{
+  "measured_at_utc": "2026-11-29T20:44:55.977764+00:00",
+  "local_free_bytes": 178876628992,
+  "nas_free_bytes": 1759093997568,
+  "nas_binding": {
+    "mount_point": "/mnt/Sirius",
+    "source": "//10.12.20.200/Sirius",
+    "filesystem": "cifs"
+  },
+  "archive_root": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data",
+  "migrated_files": 26,
+  "migrated_logical_bytes": 29965034582,
+  "evicted_file_allocated_bytes": 29965234176,
+  "compatibility_link_allocated_bytes": 106496,
+  "net_local_allocated_bytes_recovered": 29965127680,
+  "verified_migration_seconds": 848.5316467187367,
+  "verified_migration_source_mib_per_second": 33.67804133362027,
+  "checkpoint_before_bytes": 208535337216,
+  "checkpoint_after_bytes": 131833923840,
+  "modeled_peak_additional_local_bytes": 10287826816,
+  "modeled_local_admission_bytes": 21025245056,
+  "configured_local_provision_bytes": 45097156608,
+  "stage2_additional_nas_bytes": 171715245312,
+  "nas_bytes_with_history_and_reserve": 212417698134,
+  "optional_shared_assets_backup_bytes": 7284679936,
+  "nas_provision_including_optional_backup_bytes": 219702378070,
+  "test_count": 43,
+  "native_checkpoint_reconstruction": {
+    "numerical": "passed",
+    "multimodal": "passed",
+    "bit_identical_inference": true
+  },
+  "native_optimizer_updates": 0,
+  "production_launched": false,
+  "review_gate": "paused_pending_author_storage_plan_review",
+  "full_production_controller_ready": false,
+  "storage_capacity_blocker": false,
+  "remaining_work": "Finish interrupted Stage 2 scientific lock, controller, trainers/evaluators and native transfer/resource profiling before declaring full campaign ready.",
+  "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "preparation_commit": "0d585e9",
+  "storage_implementation_commit": "92074cd4608c5f1e1ac1002784f1c2df47af5e10"
+}

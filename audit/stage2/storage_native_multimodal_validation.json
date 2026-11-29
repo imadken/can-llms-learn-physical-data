@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "architecture": "Ordinary-SmolVLA",
+  "native_trainable_parameter_keys": 155,
+  "parameter_digest": "94b4397329c12fa0ff1295bb0cd11d5621e63a97cce5bc27168272ef2e0419b8",
+  "optimizer_digest": "ef201b2d6306fb7ef6df799634c013bbb822df1b62527c0cac51c47d8426f1a6",
+  "original_parameter_precision_preserved": true,
+  "scientific_checkpoint_bytes": 399582089,
+  "resumable_checkpoint_bytes": 1198765669,
+  "scientific_checkpoint_sha256": "d3cb74884b6d6407764081d568bf6edce090fe491607c6e5c4db7bab7a2b15e4",
+  "resumable_checkpoint_sha256": "ab9fe897536a0e552a2ea0de2ac6fae48ab28d057d5c4f14126ffbb395794c70",
+  "fixed_input_noise_output_bit_identical": true,
+  "inference_shape": [
+    1,
+    16,
+    7
+  ],
+  "source_checkpoint": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/S_303_u5000.pt",
+  "source_checkpoint_sha256": "4d6324fc0fc53f479ac5ee803652032f60182bcaa90c8d59cee705233c407c21",
+  "native_optimizer_updates": 0,
+  "production_experiments_launched": 0,
+  "device": "cpu",
+  "disposable_format_copies_removed_after_verification": true
+}

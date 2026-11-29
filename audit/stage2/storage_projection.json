@@ -1,0 +1,51 @@
+{
+  "workload": {
+    "numerical_fits": 18,
+    "downstream_fits": 60,
+    "evaluation_jobs": 120,
+    "final_rollouts": 18000,
+    "early_rollouts": 18000,
+    "scheduled_numerical_transitions": 100000,
+    "production_launched": false
+  },
+  "scientific_checkpoint_count": 174,
+  "completed_resumable_bundle_count": 78,
+  "before_full_state_checkpoint_bytes": 208535337216,
+  "after_scientific_weight_bytes": 69511779072,
+  "after_final_optimizer_rng_state_bytes": 62322144768,
+  "after_cumulative_checkpoint_bytes": 131833923840,
+  "peak_additional_local_components": {
+    "two_active_recovery_slots": 2397143808,
+    "next_atomic_recovery_write": 1198571904,
+    "scientific_atomic_write": 399523968,
+    "final_optimizer_state_atomic_write": 799047936,
+    "on_demand_staging": 1198571904,
+    "numerical_dataset": 2147483648,
+    "current_milestone_outputs": 1073741824,
+    "logs_and_manifests": 1073741824
+  },
+  "peak_additional_local_bytes": 10287826816,
+  "minimum_free_local_reserve_bytes": 10737418240,
+  "local_admission_bytes": 21025245056,
+  "configured_local_envelope_bytes": 34359738368,
+  "rollout_state_width_bound": 390,
+  "nas_uncompressed_rollout_upper_bytes": 36660096000,
+  "additional_nas_bytes": 171715245312,
+  "historical_migration_bytes": 29965034582,
+  "nas_capacity_required_with_history_and_reserve_bytes": 212417698134,
+  "shared_assets_already_local_are_not_copied": true,
+  "optional_diagnostics_not_in_primary_budget": true,
+  "production_launched": false,
+  "measured_parameter_bytes": {
+    "numerical": 399424128,
+    "task": 399523968
+  },
+  "nas_numerical_data_allowance_bytes": 2147483648,
+  "nas_logs_metadata_serialization_allowance_bytes": 1073741824,
+  "measurement_basis": {
+    "trainable_weight_sizes": "Exact parameter bytes from retained native numerical and ordinary SmolVLA checkpoints. Payload totals exclude small serialization overhead; a separate 1 GiB NAS allowance covers logs, metadata and serialization.",
+    "rollout_state_width": "Conservative width 390 from retained Stage 1 state traces; the 10 official Goal reset files each contain 79 coordinates (rollout_storage_widths.json).",
+    "original_250GB_estimate": "Earlier estimate was a rough cumulative forecast, not a measured SSD peak. Reconstructing full-state checkpoint retention plus the uncompressed rollout bound and numerical data gives about 247.3 GB before small outputs/reserves.",
+    "shared_assets": "Existing local immutable assets are excluded from additional SSD demand; optional future NAS backup is budgeted separately in the report."
+  }
+}

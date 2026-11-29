@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "native_trainable_parameter_keys": 155,
+  "parameter_digest": "c7f9cc247570b899c458c56dff654132ee5bdafedeb7a8d86ee9a992d5a2d8d9",
+  "optimizer_digest": "b94b968edae7dcfea0088284873d745f1c1250984afa7686b056c1feae74ab47",
+  "original_parameter_precision_preserved": true,
+  "scientific_checkpoint_bytes": 399482441,
+  "resumable_checkpoint_bytes": 1198466341,
+  "scientific_checkpoint_sha256": "72c1b0a2fa1f2b202c83d1bbbe8f8dd32198bd55512722f52348ba5675e0a51b",
+  "resumable_checkpoint_sha256": "534e2045b9642f0bde03b7475bac08975a81fb43a1fd30ce033d492fc1b99878",
+  "fixed_input_noise_output_bit_identical": true,
+  "inference_shape": [
+    1,
+    16,
+    7
+  ],
+  "source_checkpoint": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/P_101_u1000.pt",
+  "source_checkpoint_sha256": "f52bdb342bb8b1d8df6989cc9822879c5405e95698f67b28f1be42c674eb89ca",
+  "native_optimizer_updates": 0,
+  "production_experiments_launched": 0,
+  "device": "cpu",
+  "disposable_format_copies_removed_after_verification": true
+}

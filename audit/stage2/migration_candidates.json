@@ -1,0 +1,75 @@
+{
+  "measured_date": "2026-11-29",
+  "units": "bytes; parent and child totals are not additive",
+  "migrated_project_files": {
+    "count": 26,
+    "manifest": "migration_manifest.json"
+  },
+  "other_project_candidates": [
+    {
+      "path": "/home/imad/Desktop/repos/ARGLLM/artifacts",
+      "allocated_bytes": 104028848128,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    },
+    {
+      "path": "/home/imad/Desktop/repos/Phyver/outputs",
+      "allocated_bytes": 68786470912,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    },
+    {
+      "path": "/home/imad/Desktop/repos/ESANN2027/cache",
+      "allocated_bytes": 53670506496,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    },
+    {
+      "path": "/home/imad/Desktop/repos/ESANN2027/results",
+      "allocated_bytes": 32875143168,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    },
+    {
+      "path": "/home/imad/Desktop/repos/NeuroSymAgent/artifacts",
+      "allocated_bytes": 18123046912,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/artifacts",
+      "allocated_bytes": 43890966528,
+      "action": "report_only",
+      "eligibility": "Needs owner confirmation of inactive runs and artifact manifests; no external files moved."
+    }
+  ],
+  "caches": [
+    {
+      "path": "/srv/pgx/users/imad/hf_cache",
+      "allocated_bytes_lower_bound": 40055189504,
+      "access_limitation": "One blobs directory is unreadable even with refreshed labuser group; total is a lower bound.",
+      "action": "report_only; Qwen models differ from the active SmolVLA base; no duplicate established."
+    },
+    {
+      "path": "/home/imad/.cache",
+      "allocated_bytes": 361402368,
+      "action": "keep; no cache deletion needed for current budget"
+    }
+  ],
+  "protected_active_assets": {
+    "immutable_asset_count": 22,
+    "logical_bytes": 7284679936,
+    "dataset_copies_created": 0,
+    "frozen_backbone_copies_per_checkpoint": 0,
+    "action": "keep existing one-copy SSD assets; optional NAS backup budgeted separately"
+  },
+  "existing_replay_evidence": "Keep about 80 MB logical locally; future Stage 2 milestones archive automatically.",
+  "temporary_training_files": "No orphan checkpoint .tmp/.partial files found before migration; disposable native format and successful staging copies removed after verification.",
+  "excluded": [
+    "Git history",
+    "environment dependencies",
+    "active datasets/model assets",
+    "ownership/usage-unclear files"
+  ],
+  "external_files_migrated": 0
+}

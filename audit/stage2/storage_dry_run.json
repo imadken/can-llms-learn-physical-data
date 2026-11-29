@@ -1,0 +1,10 @@
+{
+  "jobs": 225,
+  "numerical_fits": 18,
+  "downstream_fits": 60,
+  "evaluation_jobs": 120,
+  "active_training_jobs_at_once": 1,
+  "milestone_policy": "archive and verify before admitting the next worker",
+  "production_gate": "paused pending author review of revised storage plan",
+  "production_launched": false
+}

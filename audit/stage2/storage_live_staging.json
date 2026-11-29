@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints/D_101_u0250.pt",
+  "sha256": "ef4d5fe6fac3335136286e0e11bb52eb53b763ef632a9f4d8945e6bd9b7a8383",
+  "bytes": 1198469427,
+  "seconds": 30.929679127875715,
+  "staged_on_local_ssd": true,
+  "checkpoint_update": 250,
+  "trainable_keys": 155,
+  "redundant_staging_copy_removed": true,
+  "persistent_archive_verified": true,
+  "production_launched": false
+}
