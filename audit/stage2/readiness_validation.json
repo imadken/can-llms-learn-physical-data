@@ -24,5 +24,9 @@
   "engineering_corpus_episodes": 8,
   "native_tests": "audit/stage2/hardware_profile.json",
   "camera_equivalence": "audit/stage2/camera_equivalence.json",
-  "optimized_native_rollout": "audit/stage2/optimized_rollout_validation.json"
+  "optimized_native_rollout": "audit/stage2/optimized_rollout_validation.json",
+  "native_worker_chain": "passed",
+  "additional_worker_chain_updates": 5,
+  "engineering_native_optimizer_updates_total": 84,
+  "implementation_commit": "4183ae26094928dcc192b913953396628ad17088"
 }

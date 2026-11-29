@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "fixture_schedules": {
+    "numerical": 2,
+    "task": 3
+  },
+  "engineering_optimizer_updates": 5,
+  "production_experiments": 0,
+  "regime": "C infrastructure only",
+  "state_projector_changed": true,
+  "conditioning_removed": true,
+  "all_required_scientific_points_archived": true,
+  "final_full_resume_archived": true,
+  "lock_sha256": "99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1",
+  "source_code_commit": "4183ae26094928dcc192b913953396628ad17088"
+}

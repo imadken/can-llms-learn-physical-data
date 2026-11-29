@@ -1,8 +1,28 @@
 {
-  "status": "not_ready",
+  "status": "ready_for_author_review",
   "production_authorized": false,
-  "remaining_validation": [
-    "Native GPU profiling and transfer/resume/rollout integration after pre-update allocation repair",
-    "Final protocol freeze and complete validation package"
-  ]
+  "production_launched": false,
+  "implementation_commit": "4183ae26094928dcc192b913953396628ad17088",
+  "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "lock_sha256": "99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1",
+  "tests_passed": 62,
+  "native_worker_chain": "passed",
+  "native_resume_transfer_masking_rollout_and_acquisition": "passed",
+  "camera_parity_all_ten_tasks": "bit-identical policy RGB and identical integration states",
+  "primary_counts": {
+    "numerical_fits": 18,
+    "downstream_fits": 60,
+    "acquisition_jobs": 18,
+    "evaluation_jobs": 120,
+    "rollouts": 36000,
+    "total_jobs": 225
+  },
+  "additional_local_provision_bytes": 45097156608,
+  "total_nas_provision_bytes": 230000000000,
+  "shared_assets_backed_up": 23,
+  "shared_ssd_originals_removed": 0,
+  "forecast_seconds_with_contingency": 2010771.164049667,
+  "launch_command_after_review": "sg labuser -c 'python3 scripts/stage2.py launch --artifacts artifacts/stage2-v1 --max-wall-hours 600 --max-accelerator-hours 600 --confirm-production-review 99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1'",
+  "remaining_implementation_blockers": [],
+  "remaining_authorization": "Final author readiness review; full production remains paused"
 }
