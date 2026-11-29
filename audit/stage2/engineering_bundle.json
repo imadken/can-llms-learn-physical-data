@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "archive": {
+    "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-readiness/engineering-evidence.tar.gz",
+    "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/14/143b5dec3724e34ce158af0c25882500cf5ebf0435e2f040b790d15836993d6a",
+    "sha256": "143b5dec3724e34ce158af0c25882500cf5ebf0435e2f040b790d15836993d6a",
+    "stored_sha256": "143b5dec3724e34ce158af0c25882500cf5ebf0435e2f040b790d15836993d6a",
+    "bytes": 3041433,
+    "stored_bytes": 3041433,
+    "codec": "none",
+    "mount": {
+      "mount_point": "/mnt/Sirius",
+      "source": "//10.12.20.200/Sirius",
+      "filesystem": "cifs"
+    }
+  },
+  "members_verified": 134,
+  "source_ssd_files_retained": true,
+  "production_results": false
+}
