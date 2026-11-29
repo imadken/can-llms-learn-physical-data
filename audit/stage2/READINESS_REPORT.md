@@ -5,11 +5,12 @@ No implementation or native-validation blocker remains. No confirmatory corpus e
 fit or task rollout has been launched. The long production schedules are deliberately
 unexecuted; validation uses disposable engineering schedules and synthetic matrices.
 
-Repository: `imadken/can-llms-learn-physical-data`  
-Local branch: `research/effect-pretraining-stage2-v1`  
-Authoritative reference: `a3d3ebad05a3a6a05793c6863634cf5b6c15fa01`  
-Implementation: `4183ae26094928dcc192b913953396628ad17088`  
-Protocol lock SHA256: `99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1`  
+- Repository: `imadken/can-llms-learn-physical-data`
+- Local branch: `research/effect-pretraining-stage2-v1`
+- Authoritative reference: `a3d3ebad05a3a6a05793c6863634cf5b6c15fa01`
+- Implementation: `4183ae26094928dcc192b913953396628ad17088`
+- Protocol lock SHA256: `99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1`
+
 Preserved storage commits: `92074cd`, `a5ff75f`. Nothing has been pushed publicly.
 
 ## Implemented and exercised
