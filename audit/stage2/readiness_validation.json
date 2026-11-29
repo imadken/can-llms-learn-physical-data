@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "tests": 62,
+  "test_command": "python3 scripts/stage2.py validate",
+  "lock_sha256": "99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1",
+  "stage1_release_and_package_manifest": "passed",
+  "stage1_manuscript_and_old_audit_unchanged": true,
+  "user_files_preserved": {
+    ".gitignore": "39cebfef0b23eb0f79a7f70eb9f0a28083525a3e062b21d9aace3c5e22f8df93",
+    "RSS_2027_Codex_Supervision_Package.zip": "041431ea95806b9a7f12f7be4b64cce1f7e8d4b22669cbd8a0b85b6ac3a0aa9c",
+    "RESEARCH_LOCK.json": "a1e95419a036e60d84fbf23da294d1e2ecf844c5ad186d3f337ac889522b44d3",
+    "PACKAGE_MANIFEST.json": "18720c3fbf7130f7754421cbe660489ba1bc7830494577ba70fea0bd6a24a386"
+  },
+  "preserved_storage_commits": [
+    "92074cd",
+    "a5ff75f"
+  ],
+  "production_authorized": false,
+  "production_fits": 0,
+  "production_corpus_episodes": 0,
+  "production_rollouts": 0,
+  "engineering_profile_updates": 75,
+  "engineering_resume_check_updates": 4,
+  "engineering_corpus_episodes": 8,
+  "native_tests": "audit/stage2/hardware_profile.json",
+  "camera_equivalence": "audit/stage2/camera_equivalence.json",
+  "optimized_native_rollout": "audit/stage2/optimized_rollout_validation.json"
+}

@@ -1,0 +1,52 @@
+{
+  "scheduled_attempts": 8,
+  "valid_episodes": 8,
+  "valid_transitions": 1600,
+  "invalid_episodes": [],
+  "records": [
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_000.json",
+      "sha256": "58ca6ffe01af10ffbd391e1fb5149de3f7fb4d3b20e45644eb34d67e30251c8d",
+      "bytes": 1151
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_001.json",
+      "sha256": "5ffcb8279c024e22bde3b3ce3de6994d67ab87f20d8f3bf9c5d4cd4468dfdf06",
+      "bytes": 21990
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_002.json",
+      "sha256": "786230080dc2f9b68c62226b5e80a1a364b7bc046e432b12d64893f3ddcb57d6",
+      "bytes": 1151
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_003.json",
+      "sha256": "24df9c31f2df57e360860c3c1a2cf83355e38399465f3ab0abfafdd22f694ad1",
+      "bytes": 23795
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_004.json",
+      "sha256": "b71b49c3cb272016be8750c36f18f0f5e7d410289f420d17852ef1c825319e43",
+      "bytes": 2675
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_005.json",
+      "sha256": "baacb83d3bcd0c730b3560b55eb6c64fbf69951d9a23c38acaa75d99b7374626",
+      "bytes": 45836
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_006.json",
+      "sha256": "47eaadd0206a733f1e9f5f127c14fe41cb641f80e1be4e3785ad871f0e482756",
+      "bytes": 2674
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/corpus/records/episode_007.json",
+      "sha256": "cea30b57a2723aaedc69b1c5fcf45a73aa60b2ba1f1caec5ad587a13e4ba7af5",
+      "bytes": 45998
+    }
+  ],
+  "scope": "8 development-only episodes; not confirmatory corpus",
+  "production_episodes": 0,
+  "bank_targets": 8,
+  "mean_episode_seconds": 2.7005802279454656
+}

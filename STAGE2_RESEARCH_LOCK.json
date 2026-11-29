@@ -1,0 +1,521 @@
+{
+  "version": "stage2-v1",
+  "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "files": [
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/demonstrations.json",
+      "sha256": "d0177892133f408b9d03a62a206521991bc5252daa650142a35e1ee0510d7ed6",
+      "bytes": 92427
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/diagnostics.json",
+      "sha256": "e3fa0588cda0135e51301fa9830162354219d54700bea3a275b6451f74a65e38",
+      "bytes": 642
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/episodes.json",
+      "sha256": "f2fa295998ed8f5df3cc8150984aad174228e44945458c1e375120e5926dce69",
+      "bytes": 103333
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/jobs.json",
+      "sha256": "6cbc32530065e9a78c410a9609b365e345b5b17ab187321d928b5fb7edde501f",
+      "bytes": 53460
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/manifest.json",
+      "sha256": "6258e80e1d2a3685f18731353360a23f0e4df50c224db3bf766ff09ac9a6a758",
+      "bytes": 1412
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-v1/inputs/resets.json",
+      "sha256": "0250e6c3dc0cca94ae8f0db2611f8c34ebd9f5554f8da5c091bdfbbaa107ef8b",
+      "bytes": 15179
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/camera_equivalence.json",
+      "sha256": "42f0963c5ddf004c9b9d57305cd598ddb3c6537e9da872441adc64bd84dbdf50",
+      "bytes": 17883
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/contact_preflight_attempt1.json",
+      "sha256": "9a35940eadba3dc5c45afc0974baca1fff838446509b3d0cb76cc9ea1045edd7",
+      "bytes": 480056
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/frozen_inputs/demonstrations.json",
+      "sha256": "d0177892133f408b9d03a62a206521991bc5252daa650142a35e1ee0510d7ed6",
+      "bytes": 92427
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/frozen_inputs/diagnostics.json",
+      "sha256": "e3fa0588cda0135e51301fa9830162354219d54700bea3a275b6451f74a65e38",
+      "bytes": 642
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/frozen_inputs/episodes.json",
+      "sha256": "f2fa295998ed8f5df3cc8150984aad174228e44945458c1e375120e5926dce69",
+      "bytes": 103333
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/frozen_inputs/jobs.json",
+      "sha256": "6cbc32530065e9a78c410a9609b365e345b5b17ab187321d928b5fb7edde501f",
+      "bytes": 53460
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/frozen_inputs/resets.json",
+      "sha256": "0250e6c3dc0cca94ae8f0db2611f8c34ebd9f5554f8da5c091bdfbbaa107ef8b",
+      "bytes": 15179
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/hardware_profile.json",
+      "sha256": "541b2a0dd19b5d9ac9a500c1ead36098dd3131fb3921e311202d39f5494dbd99",
+      "bytes": 20644
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/optimized_rollout_validation.json",
+      "sha256": "f4d49f675719ced16cc8819c94da3f18b268ee84e1e88bc13a32610c2a27c080",
+      "bytes": 279
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/rollout_io_profile.json",
+      "sha256": "e29b90d141def8a60038b5c5d876d8432d7cad699d5257d6ec74cdd4e91be3f6",
+      "bytes": 8454
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/configs/stage2_locked.json",
+      "sha256": "7d0e02ce668d77e8d5ba354586c2f24046d0a7d956e7be0b178cca7de8c5be10",
+      "bytes": 1234
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/configs/stage2_run_manifest.json",
+      "sha256": "c8981634a3cb511df20f8a13b01a32f91dd2f845ddd85d3b82c506f4919f7c21",
+      "bytes": 61592
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/configs/stage2_storage.json",
+      "sha256": "fd33efb4ce2faf13982f23b09f7e0e7b4f825c7a7a2a9883af82b44731ba33fc",
+      "bytes": 795
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/paper/rss2027_stage1/main.tex",
+      "sha256": "6add361b6d569d0aefcec1424a9e9f176f48796c8285a72ce9e97ef46528f079",
+      "bytes": 26687
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/research/STAGE2_ANALYSIS_PLAN.md",
+      "sha256": "570f7ee6befde01d4be1ab8af802d485d129cfa4bba042a4e00f48167ca891a9",
+      "bytes": 3424
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/research/STAGE2_PROTOCOL.md",
+      "sha256": "2ee347c4bb0ac6951dc0da0cab377bc06888f8e71c532f53eb8738ff6270a3f5",
+      "bytes": 10652
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/resolved_environment.json",
+      "sha256": "d5d077f49191437ed0cfc0eecd21231af22381c1808569c049b50e7b4c9658d1",
+      "bytes": 68385
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/scripts/stage2.py",
+      "sha256": "57385938637edd002e24ee8b03b2474e090af99649bbd808491ff124915879a3",
+      "bytes": 2005
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/__init__.py",
+      "sha256": "ff847915b90d9d69e1f31af212f2a5214d27a8c6dbbb9c0657556d04ea6c1d00",
+      "bytes": 68
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/acquisition.py",
+      "sha256": "d32c12ec50d7d09c482e241ce66fb19dbcd7e8573bb891bec9c488cf37ebf7db",
+      "bytes": 22573
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/baseline.py",
+      "sha256": "a9e0d079faf8c98e1e6606156e2bc10656af5b0f6c86710f93a8fc63c486d0c6",
+      "bytes": 16764
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/campaign.py",
+      "sha256": "7c7c1e1bdde21649c40ecc7c4e9fb89a63503ff9cd9a4b678fdbda7f905bdec8",
+      "bytes": 4685
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/checks.py",
+      "sha256": "f84b6e503f431a891a55612e9564cd5ce3252491123ead976f1b1993b3dddbc2",
+      "bytes": 5243
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/collection.py",
+      "sha256": "5984238370d7dbd697783e5c8af7491b71deac65e275b3009d6dcfd34aa3d3ed",
+      "bytes": 8572
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/coordinates.py",
+      "sha256": "17ddbf90105250d18f15d2b43d2978839fce1dbfbef9ce0669519a840f343a79",
+      "bytes": 5054
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/demonstrations.py",
+      "sha256": "ab72364deeb0c4afa70f0d13955f807ec40fc53f6fab74a6c12726c40c2e6ecc",
+      "bytes": 6309
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/deployment.py",
+      "sha256": "cd98572d21a1a763ce9e1eb8cb26db005f3b960e57ac04675133620452af4f35",
+      "bytes": 2434
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/effect_scaling.py",
+      "sha256": "30c576cf82ce29fe641d30a53965ef41053288df3c9f82c885694f0fa52eea8e",
+      "bytes": 4491
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/integrity.py",
+      "sha256": "1522793b38446c4fad3101f441efc760432f1557f4b79aaf195fa918bb1a5356",
+      "bytes": 1641
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/native_flow.py",
+      "sha256": "9ec8258324ef97544db7f3a5d3eafcf65e172779c393861bf23a3b86fbc3235f",
+      "bytes": 6787
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/plots.py",
+      "sha256": "7a6ed4252d7d4a3a0d4b190f74df2b370bc0c6ca275d38f81af2466453d83384",
+      "bytes": 13099
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/preparation.py",
+      "sha256": "ab2e20254c07f1c06f580e152fc6d35fceaa6b3b0f124ac58f90e7ad5766372f",
+      "bytes": 5181
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/profiling.py",
+      "sha256": "c27c751faac86012b9cbe683e30418d9f1e06cf9c077d7a25d07d84faef5e6a7",
+      "bytes": 16970
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/reporting.py",
+      "sha256": "3b698901f30da3ee6f807a2a27a91ab90fc17711cbd0e60455479d41a9355f46",
+      "bytes": 23350
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/residuals.py",
+      "sha256": "89c5b77c3b4e78a1bb8e6251fe47829b08f984f45b4051e3e87b4e322ec318a8",
+      "bytes": 16084
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/resources.py",
+      "sha256": "3e6a0de7732e32f6044a22adc01bd55090b8a1bb34fcb01d0a7db7e9ce6dec3e",
+      "bytes": 5553
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/schedule.py",
+      "sha256": "9707b8bdf0ffeed2cdd8f519093e0fdbeb832516fe4899a2503bed9198ae529b",
+      "bytes": 2327
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/simulation.py",
+      "sha256": "6cd8ec35811f137e6fba5f503a4e3200e0521be13846db4a383573e0fc540e9a",
+      "bytes": 14189
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/__init__.py",
+      "sha256": "dd0f1747f31ed366c9980defee82a84e4b477a5740c9178b9e19ce3f0b6d7c0a",
+      "bytes": 83
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/__main__.py",
+      "sha256": "5399f9cebe45b9be7f2b37d79597f9425e68df34f8fdf0d371b5bc349928c8c3",
+      "bytes": 9099
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/acquisition.py",
+      "sha256": "330ccfa8f0766703e69356eb01094734a440637bafcd4a76ce66de041f708533",
+      "bytes": 16060
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/analysis.py",
+      "sha256": "e3880e5c8c9f91ddfbd0440d954bc9d7c4522a6f2c5b0e301fb27b1ef7890a10",
+      "bytes": 8226
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/archival.py",
+      "sha256": "191bb6f1e5f9cb7c1bf18527d2a31ec60570f0e628cb0f495fc572c48a8c4ca6",
+      "bytes": 19948
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/camera_validation.py",
+      "sha256": "d8cb73f6346ab9547464696d22d26775a95ee229f00a11277af2b54d76591aa6",
+      "bytes": 8517
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/cameras.py",
+      "sha256": "0a802ba9c24bd8cfa0e443d956ef3e8a984877ef5958a9288cbf51e39a33a5f2",
+      "bytes": 1195
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/checkpoints.py",
+      "sha256": "e70afa4c0c4e94e96b6673a8de9e1748d6264553420abaf14d323f649dae9bbc",
+      "bytes": 18046
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/collection.py",
+      "sha256": "0b9ee9fc5b87f06fd0bc850dbdcce0cd7900fecf928da779ff4d079b425e1049",
+      "bytes": 8728
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/contact.py",
+      "sha256": "1cffb0598bf48114ec4828e7cd8d5f58eaa55d5938723468758657228a7b2372",
+      "bytes": 5340
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/contracts.py",
+      "sha256": "5fc3fefa8b77efc033b73ccb3b85fbdd7741b5b5b827d93ef612b4e6d12bcf3b",
+      "bytes": 3763
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/controller.py",
+      "sha256": "3579f4ef80bc9894c2785bfd2fe824deae0b2cef452d08277f1039dae9c6bff7",
+      "bytes": 7459
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/data.py",
+      "sha256": "45889d33e8e19be8e49b56369c3fd2eea0f2d5004ec0b1c0b914d85c69eb84d3",
+      "bytes": 12188
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/diagnostics.py",
+      "sha256": "4c95ab9f509a11b7f0441126eb8cf9e2f65554f297ab79d8b2f32d3475e5eb08",
+      "bytes": 8351
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/engineering.py",
+      "sha256": "1e6d8d1ff191e9d7df543dbdcdf860197762190521a7c2d295348035b7574eae",
+      "bytes": 20441
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/evaluation.py",
+      "sha256": "bce98467094abd05c680038d4c9dbbd6f5c00bb4fe1d611882b4eef1704cf4ad",
+      "bytes": 12532
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/planning.py",
+      "sha256": "41ee2af4fd95021cfff1dc1d71d3caa1a7d8bff944e68a21dda4cbf0912c019a",
+      "bytes": 5229
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/protocol.py",
+      "sha256": "e2f28905a05eae0e6026abc05c04e3647cf67b0d7ab0efa9b51e2511dac365c8",
+      "bytes": 6850
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/rollout_profile.py",
+      "sha256": "006a29350c1a13f17b46d8e8e368a7ac3018ec566a449a792945898394d80275",
+      "bytes": 4009
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/shared_assets.py",
+      "sha256": "a7f969782d6cdb60d1fd487a07997d3c7dbc705ceb463e171b6c5eb8b9bef79c",
+      "bytes": 1771
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/storage.py",
+      "sha256": "97b55a2c7140839d6a50387d994c903f016be94b00a1ac38dab8936bee3f40a9",
+      "bytes": 5287
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/storage_audit.py",
+      "sha256": "e55b3f98e8c5c43b9a295cc6480a2b3bc0a99a2a8f0319f4ce457d5c47e7283e",
+      "bytes": 8245
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/storage_budget.py",
+      "sha256": "e5ae5d2b980c36900a23f071664ffed3af3cc911ddd06690966da367a5a69bf9",
+      "bytes": 12781
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/storage_validation.py",
+      "sha256": "8224e3a846a449a6c9124875757c27d71ca804f45a9c6d2f3f96536897adc9df",
+      "bytes": 7165
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/trainers.py",
+      "sha256": "859408f596f07cec9872fc936871160ba7b5a196fdbd4a95901c11d4a66dcae5",
+      "bytes": 17374
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/stage2/workers.py",
+      "sha256": "4ff17d95d517c99bacea2cff0aa72127dea46fdc28cb1bd1a043456ed1cef535",
+      "bytes": 11028
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/training.py",
+      "sha256": "953ff20d06a4d2e9d8e33f0bdb60d7d6f006b1cd9d2c6a8ccfae0775627a2d10",
+      "bytes": 14006
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/training_audit.py",
+      "sha256": "fbede1fb089150022d8a7ea3018a0039eb315422e93389e1d153b2e0a811c1b6",
+      "bytes": 7334
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src/effect_pretraining/training_data.py",
+      "sha256": "61779a94718a5717dcc8a1b42843329bef6a763d8053ab53d0dcc293edd753e3",
+      "bytes": 4673
+    }
+  ],
+  "shared_assets": {
+    "base_model": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla/model.safetensors",
+      "sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+      "bytes": 906712520
+    },
+    "vlm_chat_template.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/chat_template.json",
+      "sha256": "b585e3598909a5687f9f9d738d35223724dedef256b9b274e1cbfb32b13c74bf",
+      "bytes": 430
+    },
+    "vlm_added_tokens.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/added_tokens.json",
+      "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+      "bytes": 4739
+    },
+    "vlm_processor_config.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/processor_config.json",
+      "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+      "bytes": 67
+    },
+    "vlm_generation_config.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/generation_config.json",
+      "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+      "bytes": 136
+    },
+    "vlm_config.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/config.json",
+      "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+      "bytes": 3767
+    },
+    "vlm_tokenizer.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/tokenizer.json",
+      "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+      "bytes": 3548256
+    },
+    "vlm_preprocessor_config.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/preprocessor_config.json",
+      "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+      "bytes": 599
+    },
+    "vlm_tokenizer_config.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/tokenizer_config.json",
+      "sha256": "dd9ce2ab89a3dd881bd9378f1a79b943a064b9275a7e1706d5b7b47b68977913",
+      "bytes": 28626
+    },
+    "vlm_vocab.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/vocab.json",
+      "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+      "bytes": 800662
+    },
+    "vlm_special_tokens_map.json": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/special_tokens_map.json",
+      "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+      "bytes": 868
+    },
+    "vlm_merges.txt": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/merges.txt",
+      "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+      "bytes": 466391
+    },
+    "demonstrations_task_0": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+      "sha256": "20252c7cf98cd7437061f7f200ae7b6cb6219fabbd53b4536dfaa8abda6ab737",
+      "bytes": 702223367
+    },
+    "demonstrations_task_1": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_the_stove_demo.hdf5",
+      "sha256": "ff77d3bf0f89a147d423840ecbd842cd63c3c55aeead91f88dbc0917be473e99",
+      "bytes": 509123820
+    },
+    "demonstrations_task_2": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_wine_bottle_on_top_of_the_cabinet_demo.hdf5",
+      "sha256": "7dc087a7596d5cbbe394f681b21a0be434438b0dca73ac430c293fe4c818404a",
+      "bytes": 540179470
+    },
+    "demonstrations_task_3": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/open_the_top_drawer_and_put_the_bowl_inside_demo.hdf5",
+      "sha256": "1b50d99a053a7e4547c9ae9ccd2e3cd762543d27be78f240f13440d7ae487ae8",
+      "bytes": 1017886342
+    },
+    "demonstrations_task_4": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_top_of_the_cabinet_demo.hdf5",
+      "sha256": "e14c84ebc820a13ef9a92ca82a7f04bb299f0ee96dfe9cc907bab71aeb2683b2",
+      "bytes": 510414285
+    },
+    "demonstrations_task_5": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/push_the_plate_to_the_front_of_the_stove_demo.hdf5",
+      "sha256": "36b4e1bced49d2f4ff6b2fce6b1596a63978e14199e2513cd0df71e127bf47a6",
+      "bytes": 762855139
+    },
+    "demonstrations_task_6": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_cream_cheese_in_the_bowl_demo.hdf5",
+      "sha256": "ee58a7d72c143a71bf1448674e70940ac7781c1d1bb10a1b0c7a5c69b26abbef",
+      "bytes": 535715512
+    },
+    "demonstrations_task_7": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/turn_on_the_stove_demo.hdf5",
+      "sha256": "387fc10747696b80dea6ed8d7f2beaa162bf92ae11750b241073cbd33aac73d5",
+      "bytes": 447509922
+    },
+    "demonstrations_task_8": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_the_plate_demo.hdf5",
+      "sha256": "e69528b0cf10dfc59b20698e12ec2affc03f3887309034d3eb74cac3ec929406",
+      "bytes": 468246288
+    },
+    "demonstrations_task_9": {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_wine_bottle_on_the_rack_demo.hdf5",
+      "sha256": "f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
+      "bytes": 878958730
+    },
+    "base_config": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla/config.json",
+      "sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+      "bytes": 2299
+    }
+  },
+  "external_sources": [
+    {
+      "path": "/home/imad/Desktop/repos/TRACE_RSS2027/experiments/pusht_pretrained_evidence/.venv/lib/python3.11/site-packages/lerobot/policies/smolvla/modeling_smolvla.py",
+      "sha256": "84749a5d1e01211c16315f58cc647dcd66c1593de86fdd6d23a685beb5fdd63f"
+    },
+    {
+      "path": "/home/imad/Desktop/repos/TRACE_RSS2027/experiments/pusht_pretrained_evidence/.venv/lib/python3.11/site-packages/lerobot/policies/smolvla/smolvlm_with_expert.py",
+      "sha256": "0178ae64a804031cc99f109ab5ab4d00ebe3e5bbaae86d5e529884ed2ffb4d1d"
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/external/libero-official/libero/libero/envs/env_wrapper.py",
+      "sha256": "a782fb76c9792268d28979474fe72849e1e98ada49c8e997a65359a8d6b6acd0"
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/external/libero-official/libero/libero/assets/stable_scanned_objects/plate/plate.xml",
+      "sha256": "72b4de23b2daa3169843b784998c0c3c30a6559c6c85917c6b86e3d39fa241e6"
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/controllers/osc.py",
+      "sha256": "cfa62a0e719bc53ef0c701efa66f7b3e2272d4fca2150ec73c05bb145eba85cb"
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/models/assets/grippers/panda_gripper.xml",
+      "sha256": "d9d68123909d6910488310d0fae4e358ed4ac831c6d0957f3e30893a5412baac"
+    },
+    {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/utils/observables.py",
+      "sha256": "19ea2e0e2cfb4ebcd5911cd2526dd645859535d25fc7bc55944c54a90e6672dc",
+      "bytes": 16066
+    }
+  ],
+  "compute_allocation": "First P seed actual 5000-update seconds / locked measured task-update seconds per budget; freeze before task evaluation",
+  "production_authorized": false
+}

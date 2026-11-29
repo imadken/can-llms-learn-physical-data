@@ -1,0 +1,57 @@
+..............................................................           [100%]
+=============================== warnings summary ===============================
+../../../../../srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:53
+  /srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:53: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+    ROBOSUITE_DEFAULT_LOGGER.warn("No private macro file found!")
+
+../../../../../srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:54
+  /srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:54: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+    ROBOSUITE_DEFAULT_LOGGER.warn("It is recommended to use a private macro file")
+
+../../../../../srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:55
+  /srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/robosuite/macros.py:55: DeprecationWarning: The 'warn' method is deprecated, use 'warning' instead
+    ROBOSUITE_DEFAULT_LOGGER.warn("To setup, run: python {}/scripts/setup_macros.py".format(robosuite.__path__[0]))
+
+../../../../../srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/transformers/utils/hub.py:110
+  /srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/transformers/utils/hub.py:110: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+    warnings.warn(
+
+tests/test_stage2_campaign.py::test_controller_entire_dag_resume_and_all_checkpoint_archives
+  /srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/m1/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:435: UserWarning:
+      Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+      Minimum and Maximum cuda capability supported by this version of PyTorch is
+      (8.0) - (12.0)
+
+    queued_call()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+62 passed, 5 warnings in 24.19s
+{
+  "environment": {
+    "protected_science": {
+      "README.md": "018d3a159d599c497878efa955d7d8814086b4cf399346f082e381ba8eec255e",
+      "research/STAGE1_SCOPE_AND_CLAIMS.md": "f038be131cfd5abe92afd44708b32389bc88004e7c99537d9ba59607467a367a",
+      "research/PRELIMINARY_PROTOCOL.md": "2833e970c0750457f817463b06b13e9d40003ec6253ba96375e23f6b4d249c51",
+      "research/REVIEWER_OBJECTIONS.md": "97bb025f13816d9126fa000e73e38e1952034f638b284a88ec9624b126e716a1",
+      "configs/preliminary_locked.json": "2595203623e1d584517b9cf6428d4e4af3f4c19f8a062cc9ce051f64fee17edb",
+      "prompts/CODEX_PRELIMINARIES.txt": "fcd7c3f71b44f8791d83115d54e2af47317974350cf1fb5d946c4bc1424a19c2"
+    },
+    "dependencies": {
+      "torch": "2.10.0+cu130",
+      "transformers": "4.57.3",
+      "mujoco": "3.3.7",
+      "robosuite": "1.4.1",
+      "numpy": "1.26.4",
+      "scipy": "1.17.1",
+      "pydantic": "2.14.1",
+      "matplotlib": "3.11.2",
+      "pytest": "9.1.1",
+      "ruff": "0.17.1"
+    },
+    "libero_revision": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+    "stage1_cutoff_applies": false
+  },
+  "lock_sha256": "99bb66da1a72b6cd3c7fb481c489f69bb5c34ba3b1278b29d72ba56a0cb317f1",
+  "production_launched": false
+}

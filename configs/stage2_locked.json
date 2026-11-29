@@ -1,0 +1,62 @@
+{
+  "version": "stage2-v1",
+  "reference_commit": "a3d3ebad05a3a6a05793c6863634cf5b6c15fa01",
+  "seeds": [
+    11001,
+    12002,
+    13003,
+    14004,
+    15005,
+    16006
+  ],
+  "tasks": 10,
+  "demonstration_budgets": [
+    10,
+    40
+  ],
+  "validation_demonstrations": 5,
+  "episodes": 500,
+  "retained_steps": 200,
+  "collection_seed": 1942026,
+  "demonstration_seed": 1972026,
+  "acquisition_seed": 1962026,
+  "evaluation_seed": 1982026,
+  "numerical_updates": 5000,
+  "task_updates": 10000,
+  "early_task_updates": 5000,
+  "numerical_checkpoints": [
+    1000,
+    2500,
+    5000
+  ],
+  "numerical_batch": 128,
+  "task_batch": 32,
+  "numerical_microbatch": 16,
+  "task_microbatch": 8,
+  "horizon": 16,
+  "state_dim": 8,
+  "action_dim": 7,
+  "effect_dim": 6,
+  "mask_probability": 0.2,
+  "translation_tolerance_m": 0.01,
+  "rotation_tolerance_degrees": 5,
+  "reset_start": 20,
+  "reset_count": 30,
+  "rollout_actions": 300,
+  "warmup_actions": 10,
+  "actions_per_replan": 4,
+  "flow_steps": 10,
+  "acquisition_snapshots_per_category": 16,
+  "snapshot_offsets": [
+    0,
+    32,
+    64,
+    96,
+    128,
+    160
+  ],
+  "checkpoint_interval": 250,
+  "setup_cap": 240,
+  "setup_arrival_tolerance_m": 0.01,
+  "warmup_fraction": 0.1
+}

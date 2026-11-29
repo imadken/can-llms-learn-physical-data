@@ -25,6 +25,11 @@ class SharedAssets:
         import json
 
         record = json.loads(self.manifest.read_text())[name]
+        source = Path(record["path"])
+        if source.is_file() and not source.is_symlink():
+            self.store.require_local(source)
+            yield verify_record(record)
+            return
         archived = self.store.records().get(str(Path(record["path"]).absolute()))
         if archived is not None:
             if archived.sha256 != record["sha256"] or archived.bytes != record["bytes"]:

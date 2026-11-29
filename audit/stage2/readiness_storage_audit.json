@@ -1,0 +1,1401 @@
+{
+  "measured_at_utc": "2026-11-29T21:58:28.429517+00:00",
+  "process_identity": {
+    "uid": 1001,
+    "gid": 1000,
+    "groups": [
+      27,
+      100,
+      988,
+      1000,
+      1001
+    ]
+  },
+  "local": {
+    "total_bytes": 982819848192,
+    "used_bytes": 753964404736,
+    "free_bytes": 178855407616
+  },
+  "nas_mounts": [
+    {
+      "mount_id": 6961,
+      "device": 110,
+      "mount_point": "/mnt/Sirius",
+      "filesystem": "cifs",
+      "source": "//10.12.20.200/Sirius",
+      "total_bytes": 11687534592000,
+      "free_bytes": 1748611973120,
+      "process_write_access": true
+    }
+  ],
+  "stage1_categories": [
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/S_rollouts",
+      "exists": true,
+      "files": 400,
+      "symlinks": 0,
+      "logical_bytes": 49167601,
+      "allocated_bytes": 49836032,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/acquisition_replays",
+      "exists": true,
+      "files": 448,
+      "symlinks": 0,
+      "logical_bytes": 7000449,
+      "allocated_bytes": 7340032,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/checkpoints",
+      "exists": true,
+      "files": 0,
+      "symlinks": 25,
+      "logical_bytes": 0,
+      "allocated_bytes": 0,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations",
+      "exists": true,
+      "files": 10,
+      "symlinks": 0,
+      "logical_bytes": 6373112875,
+      "allocated_bytes": 6373167104,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/episodes",
+      "exists": true,
+      "files": 200,
+      "symlinks": 0,
+      "logical_bytes": 5527147,
+      "allocated_bytes": 6144000,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/models",
+      "exists": true,
+      "files": 100,
+      "symlinks": 0,
+      "logical_bytes": 9575433,
+      "allocated_bytes": 9830400,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/replays",
+      "exists": true,
+      "files": 1000,
+      "symlinks": 0,
+      "logical_bytes": 5959524,
+      "allocated_bytes": 9011200,
+      "access_errors": []
+    },
+    {
+      "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/snapshots",
+      "exists": true,
+      "files": 100,
+      "symlinks": 0,
+      "logical_bytes": 3531153,
+      "allocated_bytes": 3686400,
+      "access_errors": []
+    }
+  ],
+  "active_shared_assets": {
+    "checkpoint": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla",
+      "usage": {
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla",
+        "exists": true,
+        "files": 2,
+        "symlinks": 0,
+        "logical_bytes": 906714819,
+        "allocated_bytes": 906723328,
+        "access_errors": []
+      }
+    },
+    "vlm_assets": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm",
+      "usage": {
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm",
+        "exists": true,
+        "files": 11,
+        "symlinks": 0,
+        "logical_bytes": 4854541,
+        "allocated_bytes": 4882432,
+        "access_errors": []
+      }
+    },
+    "lerobot_source": {
+      "path": "/home/imad/Desktop/repos/TRACE_RSS2027/experiments/pusht_pretrained_evidence/.venv/lib/python3.11/site-packages/lerobot",
+      "usage": {
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/experiments/pusht_pretrained_evidence/.venv/lib/python3.11/site-packages/lerobot",
+        "exists": true,
+        "files": 248,
+        "symlinks": 0,
+        "logical_bytes": 2355516,
+        "allocated_bytes": 2908160,
+        "access_errors": []
+      }
+    },
+    "osmesa_library_dir": {
+      "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/osmesa/root/usr/lib/aarch64-linux-gnu",
+      "usage": {
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/environments/osmesa/root/usr/lib/aarch64-linux-gnu",
+        "exists": true,
+        "files": 1,
+        "symlinks": 2,
+        "logical_bytes": 14954376,
+        "allocated_bytes": 14954496,
+        "access_errors": []
+      }
+    }
+  },
+  "coarse_existing_usage": {
+    "stage2-repo-usage.tsv": [
+      {
+        "allocated_bytes": 354282795008,
+        "path": "/home/imad/Desktop/repos"
+      },
+      {
+        "allocated_bytes": 109913636864,
+        "path": "/home/imad/Desktop/repos/ARGLLM"
+      },
+      {
+        "allocated_bytes": 104028848128,
+        "path": "/home/imad/Desktop/repos/ARGLLM/artifacts"
+      },
+      {
+        "allocated_bytes": 88440360960,
+        "path": "/home/imad/Desktop/repos/ESANN2027"
+      },
+      {
+        "allocated_bytes": 77867360256,
+        "path": "/home/imad/Desktop/repos/Phyver"
+      },
+      {
+        "allocated_bytes": 68786470912,
+        "path": "/home/imad/Desktop/repos/Phyver/outputs"
+      },
+      {
+        "allocated_bytes": 53670506496,
+        "path": "/home/imad/Desktop/repos/ESANN2027/cache"
+      },
+      {
+        "allocated_bytes": 36456501248,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data"
+      },
+      {
+        "allocated_bytes": 36424855552,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts"
+      },
+      {
+        "allocated_bytes": 32875143168,
+        "path": "/home/imad/Desktop/repos/ESANN2027/results"
+      },
+      {
+        "allocated_bytes": 30368153600,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent"
+      },
+      {
+        "allocated_bytes": 18123046912,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/artifacts"
+      },
+      {
+        "allocated_bytes": 9178386432,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027"
+      },
+      {
+        "allocated_bytes": 8466804736,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/experiments"
+      },
+      {
+        "allocated_bytes": 6880256000,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.runtime"
+      },
+      {
+        "allocated_bytes": 5920997376,
+        "path": "/home/imad/Desktop/repos/Phyver/.venv-training"
+      },
+      {
+        "allocated_bytes": 4577533952,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.venv"
+      },
+      {
+        "allocated_bytes": 3580985344,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.venv"
+      },
+      {
+        "allocated_bytes": 2004598784,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing"
+      },
+      {
+        "allocated_bytes": 1971347456,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/.venv"
+      },
+      {
+        "allocated_bytes": 1605828608,
+        "path": "/home/imad/Desktop/repos/Phyver/third_party"
+      },
+      {
+        "allocated_bytes": 1163685888,
+        "path": "/home/imad/Desktop/repos/ESANN2027/.worktrees"
+      },
+      {
+        "allocated_bytes": 887562240,
+        "path": "/home/imad/Desktop/repos/ARGLLM/evaluation"
+      },
+      {
+        "allocated_bytes": 661823488,
+        "path": "/home/imad/Desktop/repos/Phyver/research"
+      },
+      {
+        "allocated_bytes": 640184320,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.venv-noetic"
+      },
+      {
+        "allocated_bytes": 462491648,
+        "path": "/home/imad/Desktop/repos/Phyver/.git"
+      },
+      {
+        "allocated_bytes": 429932544,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.git"
+      },
+      {
+        "allocated_bytes": 364294144,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/models"
+      },
+      {
+        "allocated_bytes": 298377216,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.runtime-m3c-evidence-checkout"
+      },
+      {
+        "allocated_bytes": 295272448,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/results"
+      },
+      {
+        "allocated_bytes": 263634944,
+        "path": "/home/imad/Desktop/repos/ARGLLM/bundles_for_paper"
+      },
+      {
+        "allocated_bytes": 240435200,
+        "path": "/home/imad/Desktop/repos/ESANN2027/.git"
+      },
+      {
+        "allocated_bytes": 173490176,
+        "path": "/home/imad/Desktop/repos/ESANN2027/manuscript"
+      },
+      {
+        "allocated_bytes": 169684992,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/.venv"
+      },
+      {
+        "allocated_bytes": 115089408,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/.git"
+      },
+      {
+        "allocated_bytes": 114753536,
+        "path": "/home/imad/Desktop/repos/Phyver/.venv-iphyre"
+      },
+      {
+        "allocated_bytes": 109936640,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.git"
+      },
+      {
+        "allocated_bytes": 94261248,
+        "path": "/home/imad/Desktop/repos/Phyver/research_audits"
+      },
+      {
+        "allocated_bytes": 67080192,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/traces"
+      },
+      {
+        "allocated_bytes": 53268480,
+        "path": "/home/imad/Desktop/repos/IJCAI27"
+      },
+      {
+        "allocated_bytes": 36216832,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/audits"
+      },
+      {
+        "allocated_bytes": 28864512,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.cache"
+      },
+      {
+        "allocated_bytes": 22556672,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/artifacts"
+      },
+      {
+        "allocated_bytes": 21622784,
+        "path": "/home/imad/Desktop/repos/IJCAI27/reports"
+      },
+      {
+        "allocated_bytes": 16142336,
+        "path": "/home/imad/Desktop/repos/IJCAI27/paper"
+      },
+      {
+        "allocated_bytes": 15757312,
+        "path": "/home/imad/Desktop/repos/ESANN2027/paper"
+      },
+      {
+        "allocated_bytes": 15523840,
+        "path": "/home/imad/Desktop/repos/Phyver/.venv"
+      },
+      {
+        "allocated_bytes": 9719808,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit"
+      },
+      {
+        "allocated_bytes": 9498624,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.runtime-m2-development-checkout"
+      },
+      {
+        "allocated_bytes": 9494528,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.runtime-m3-development-checkout"
+      },
+      {
+        "allocated_bytes": 9252864,
+        "path": "/home/imad/Desktop/repos/IJCAI27/.git"
+      },
+      {
+        "allocated_bytes": 8806400,
+        "path": "/home/imad/Desktop/repos/ARGLLM/SOTA"
+      },
+      {
+        "allocated_bytes": 8413184,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/.runtime"
+      },
+      {
+        "allocated_bytes": 8388608,
+        "path": "/home/imad/Desktop/repos/Phyver/papers"
+      },
+      {
+        "allocated_bytes": 7467008,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/.git"
+      },
+      {
+        "allocated_bytes": 7421952,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.runtime-s1-confirmatory-checkout"
+      },
+      {
+        "allocated_bytes": 7110656,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/tests"
+      },
+      {
+        "allocated_bytes": 5267456,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/src"
+      },
+      {
+        "allocated_bytes": 4673536,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/research_reviews"
+      },
+      {
+        "allocated_bytes": 4280320,
+        "path": "/home/imad/Desktop/repos/ESANN2027/src"
+      },
+      {
+        "allocated_bytes": 3850240,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/tests"
+      },
+      {
+        "allocated_bytes": 3813376,
+        "path": "/home/imad/Desktop/repos/ESANN2027/scripts"
+      },
+      {
+        "allocated_bytes": 3715072,
+        "path": "/home/imad/Desktop/repos/IJCAI27/src"
+      },
+      {
+        "allocated_bytes": 3624960,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/bundles"
+      },
+      {
+        "allocated_bytes": 3399680,
+        "path": "/home/imad/Desktop/repos/ARGLLM/unsloth_compiled_cache"
+      },
+      {
+        "allocated_bytes": 3342336,
+        "path": "/home/imad/Desktop/repos/Phyver/src"
+      },
+      {
+        "allocated_bytes": 3112960,
+        "path": "/home/imad/Desktop/repos/ESANN2027/archival"
+      },
+      {
+        "allocated_bytes": 2965504,
+        "path": "/home/imad/Desktop/repos/Phyver/scripts"
+      },
+      {
+        "allocated_bytes": 2510848,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/src"
+      },
+      {
+        "allocated_bytes": 2113536,
+        "path": "/home/imad/Desktop/repos/Phyver/tests"
+      },
+      {
+        "allocated_bytes": 1617920,
+        "path": "/home/imad/Desktop/repos/ESANN2027/tests"
+      },
+      {
+        "allocated_bytes": 1548288,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/figures"
+      },
+      {
+        "allocated_bytes": 1404928,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/experiments"
+      },
+      {
+        "allocated_bytes": 1396736,
+        "path": "/home/imad/Desktop/repos/ARGLLM/src"
+      },
+      {
+        "allocated_bytes": 1290240,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/scripts"
+      },
+      {
+        "allocated_bytes": 1249280,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/initialplans"
+      },
+      {
+        "allocated_bytes": 1224704,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/ros1_bridge"
+      },
+      {
+        "allocated_bytes": 1187840,
+        "path": "/home/imad/Desktop/repos/IJCAI27/configs"
+      },
+      {
+        "allocated_bytes": 1110016,
+        "path": "/home/imad/Desktop/repos/Phyver/artifacts"
+      },
+      {
+        "allocated_bytes": 1056768,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/scripts"
+      },
+      {
+        "allocated_bytes": 999424,
+        "path": "/home/imad/Desktop/repos/ARGLLM/tests"
+      },
+      {
+        "allocated_bytes": 954368,
+        "path": "/home/imad/Desktop/repos/ARGLLM/docs"
+      },
+      {
+        "allocated_bytes": 937984,
+        "path": "/home/imad/Desktop/repos/Phyver/data"
+      },
+      {
+        "allocated_bytes": 892928,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/ros1_bridge"
+      },
+      {
+        "allocated_bytes": 802816,
+        "path": "/home/imad/Desktop/repos/ARGLLM/scripts"
+      },
+      {
+        "allocated_bytes": 753664,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/src"
+      },
+      {
+        "allocated_bytes": 684032,
+        "path": "/home/imad/Desktop/repos/ESANN2027/research"
+      },
+      {
+        "allocated_bytes": 626688,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/docs"
+      },
+      {
+        "allocated_bytes": 622592,
+        "path": "/home/imad/Desktop/repos/Phyver/docs"
+      },
+      {
+        "allocated_bytes": 573440,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/experiments"
+      },
+      {
+        "allocated_bytes": 536576,
+        "path": "/home/imad/Desktop/repos/IJCAI27/tests"
+      },
+      {
+        "allocated_bytes": 516096,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/paper"
+      },
+      {
+        "allocated_bytes": 475136,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/docs"
+      },
+      {
+        "allocated_bytes": 319488,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/paper"
+      },
+      {
+        "allocated_bytes": 294912,
+        "path": "/home/imad/Desktop/repos/IJCAI27/scripts"
+      },
+      {
+        "allocated_bytes": 270336,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/reference"
+      },
+      {
+        "allocated_bytes": 262144,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/src"
+      },
+      {
+        "allocated_bytes": 258048,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/figures"
+      },
+      {
+        "allocated_bytes": 237568,
+        "path": "/home/imad/Desktop/repos/ARGLLM/experiments"
+      },
+      {
+        "allocated_bytes": 225280,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/utils"
+      },
+      {
+        "allocated_bytes": 208896,
+        "path": "/home/imad/Desktop/repos/IJCAI27/docs"
+      },
+      {
+        "allocated_bytes": 196608,
+        "path": "/home/imad/Desktop/repos/ESANN2027/paper_lock"
+      },
+      {
+        "allocated_bytes": 172032,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 163840,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/scripts"
+      },
+      {
+        "allocated_bytes": 163840,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/tests"
+      },
+      {
+        "allocated_bytes": 155648,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/tests"
+      },
+      {
+        "allocated_bytes": 143360,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 122880,
+        "path": "/home/imad/Desktop/repos/ESANN2027/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 122880,
+        "path": "/home/imad/Desktop/repos/Phyver/paper"
+      },
+      {
+        "allocated_bytes": 110592,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 90112,
+        "path": "/home/imad/Desktop/repos/Phyver/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 77824,
+        "path": "/home/imad/Desktop/repos/Phyver/.github"
+      },
+      {
+        "allocated_bytes": 73728,
+        "path": "/home/imad/Desktop/repos/Phyver/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 65536,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/research"
+      },
+      {
+        "allocated_bytes": 65536,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 61440,
+        "path": "/home/imad/Desktop/repos/ESANN2027/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 61440,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 61440,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/research_specs"
+      },
+      {
+        "allocated_bytes": 61440,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/archive"
+      },
+      {
+        "allocated_bytes": 53248,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/scenes"
+      },
+      {
+        "allocated_bytes": 49152,
+        "path": "/home/imad/Desktop/repos/TRACE_RSS2027/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 49152,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 49152,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/.runtime"
+      },
+      {
+        "allocated_bytes": 45056,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 36864,
+        "path": "/home/imad/Desktop/repos/Phyver/results"
+      },
+      {
+        "allocated_bytes": 36864,
+        "path": "/home/imad/Desktop/repos/Phyver/PGX-documentation"
+      },
+      {
+        "allocated_bytes": 36864,
+        "path": "/home/imad/Desktop/repos/ARGLLM/PGX-documentation"
+      },
+      {
+        "allocated_bytes": 36864,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/PGX-documentation"
+      },
+      {
+        "allocated_bytes": 32768,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.ruff_cache"
+      },
+      {
+        "allocated_bytes": 32768,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/.pytest_cache"
+      },
+      {
+        "allocated_bytes": 32768,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/scripts"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/home/imad/Desktop/repos/Phyver/configs"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/simulation"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/simulation"
+      },
+      {
+        "allocated_bytes": 20480,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/configs"
+      },
+      {
+        "allocated_bytes": 20480,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/deploy"
+      },
+      {
+        "allocated_bytes": 16384,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/prompts"
+      },
+      {
+        "allocated_bytes": 16384,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent/.github"
+      },
+      {
+        "allocated_bytes": 16384,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/.github"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/.github"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/docs"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/Desktop/repos/IJCAI27/.github"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/ESANN2027/configs"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/ESANN2027/science_review"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/ARGLLM/.vscode"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/IJCAI27/data"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/IJCAI27/artifacts"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/IJCAI27/schemas"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/Desktop/repos/NeuroSymAgent-paper-writing/utils"
+      }
+    ],
+    "stage2-prior-usage.tsv": [
+      {
+        "allocated_bytes": 53859069952,
+        "path": "/srv/pgx/users/imad/work"
+      },
+      {
+        "allocated_bytes": 53859065856,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027"
+      },
+      {
+        "allocated_bytes": 53853413376,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments"
+      },
+      {
+        "allocated_bytes": 53674967040,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal"
+      },
+      {
+        "allocated_bytes": 77684736,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/qoed_unit_equivariance"
+      },
+      {
+        "allocated_bytes": 46813184,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/pusht_autonomous_research"
+      },
+      {
+        "allocated_bytes": 20168704,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/feedback_value_pilot"
+      },
+      {
+        "allocated_bytes": 9670656,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/pusht_pretrained_evidence"
+      },
+      {
+        "allocated_bytes": 7630848,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/prospective_safety_full_campaign"
+      },
+      {
+        "allocated_bytes": 5066752,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/kinder_consequence_pilot"
+      },
+      {
+        "allocated_bytes": 4857856,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/dynpusht_contact_pilot"
+      },
+      {
+        "allocated_bytes": 4685824,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/research_reviews"
+      },
+      {
+        "allocated_bytes": 4395008,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/research_reviews/20261014_action_memory_null"
+      },
+      {
+        "allocated_bytes": 4014080,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/terminal_reliability_comparison"
+      },
+      {
+        "allocated_bytes": 1748992,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/undirected_exact_triage"
+      },
+      {
+        "allocated_bytes": 425984,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/prospective_safety_official_data"
+      },
+      {
+        "allocated_bytes": 380928,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/audits"
+      },
+      {
+        "allocated_bytes": 376832,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/audits/20261013_v2_physics_gate"
+      },
+      {
+        "allocated_bytes": 360448,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/prospective_safety_feasibility"
+      },
+      {
+        "allocated_bytes": 229376,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/research_specs"
+      },
+      {
+        "allocated_bytes": 159744,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/research_reviews/rss2027_candidate_screening"
+      },
+      {
+        "allocated_bytes": 139264,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/scripts"
+      },
+      {
+        "allocated_bytes": 98304,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/research_reviews/rss2027_c1_theorem_gate"
+      },
+      {
+        "allocated_bytes": 94208,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/src"
+      },
+      {
+        "allocated_bytes": 90112,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/src/trace_audit"
+      },
+      {
+        "allocated_bytes": 45056,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/scripts/undirected_weld_v2"
+      },
+      {
+        "allocated_bytes": 28672,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/tests"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/srv/pgx/users/imad/work/axisguide-rss2027/tests/undirected_weld_v2"
+      }
+    ],
+    "stage2-cache-usage.tsv": [
+      {
+        "allocated_bytes": 361402368,
+        "path": "/home/imad/.cache"
+      },
+      {
+        "allocated_bytes": 151642112,
+        "path": "/home/imad/.cache/tracker3"
+      },
+      {
+        "allocated_bytes": 151638016,
+        "path": "/home/imad/.cache/tracker3/files"
+      },
+      {
+        "allocated_bytes": 143536128,
+        "path": "/home/imad/.cache/vllm"
+      },
+      {
+        "allocated_bytes": 143486976,
+        "path": "/home/imad/.cache/vllm/torch_compile_cache"
+      },
+      {
+        "allocated_bytes": 46100480,
+        "path": "/home/imad/.cache/tectonic"
+      },
+      {
+        "allocated_bytes": 24457216,
+        "path": "/home/imad/.cache/tectonic/formats"
+      },
+      {
+        "allocated_bytes": 21639168,
+        "path": "/home/imad/.cache/tectonic/bundles"
+      },
+      {
+        "allocated_bytes": 6959104,
+        "path": "/home/imad/.cache/nvidia"
+      },
+      {
+        "allocated_bytes": 6955008,
+        "path": "/home/imad/.cache/nvidia/GLCache"
+      },
+      {
+        "allocated_bytes": 6922240,
+        "path": "/home/imad/.cache/flashinfer"
+      },
+      {
+        "allocated_bytes": 6918144,
+        "path": "/home/imad/.cache/flashinfer/0.6.13"
+      },
+      {
+        "allocated_bytes": 2379776,
+        "path": "/home/imad/.cache/mesa_shader_cache_db"
+      },
+      {
+        "allocated_bytes": 1376256,
+        "path": "/home/imad/.cache/fontconfig"
+      },
+      {
+        "allocated_bytes": 659456,
+        "path": "/home/imad/.cache/thumbnails"
+      },
+      {
+        "allocated_bytes": 577536,
+        "path": "/home/imad/.cache/thumbnails/large"
+      },
+      {
+        "allocated_bytes": 458752,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part0"
+      },
+      {
+        "allocated_bytes": 425984,
+        "path": "/home/imad/.cache/gstreamer-1.0"
+      },
+      {
+        "allocated_bytes": 372736,
+        "path": "/home/imad/.cache/ibus"
+      },
+      {
+        "allocated_bytes": 368640,
+        "path": "/home/imad/.cache/ibus/bus"
+      },
+      {
+        "allocated_bytes": 299008,
+        "path": "/home/imad/.cache/TeamViewer"
+      },
+      {
+        "allocated_bytes": 294912,
+        "path": "/home/imad/.cache/TeamViewer/qmlcache"
+      },
+      {
+        "allocated_bytes": 249856,
+        "path": "/home/imad/.cache/matplotlib"
+      },
+      {
+        "allocated_bytes": 204800,
+        "path": "/home/imad/.cache/torch"
+      },
+      {
+        "allocated_bytes": 200704,
+        "path": "/home/imad/.cache/torch/kernels"
+      },
+      {
+        "allocated_bytes": 65536,
+        "path": "/home/imad/.cache/qtshadercache-arm64-little_endian-lp64"
+      },
+      {
+        "allocated_bytes": 53248,
+        "path": "/home/imad/.cache/evolution"
+      },
+      {
+        "allocated_bytes": 49152,
+        "path": "/home/imad/.cache/thumbnails/normal"
+      },
+      {
+        "allocated_bytes": 36864,
+        "path": "/home/imad/.cache/uv"
+      },
+      {
+        "allocated_bytes": 32768,
+        "path": "/home/imad/.cache/vllm/flashinfer_autotune_cache"
+      },
+      {
+        "allocated_bytes": 28672,
+        "path": "/home/imad/.cache/xfce4"
+      },
+      {
+        "allocated_bytes": 28672,
+        "path": "/home/imad/.cache/thumbnails/fail"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/home/imad/.cache/rhythmbox"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/home/imad/.cache/xfce4/notifyd"
+      },
+      {
+        "allocated_bytes": 20480,
+        "path": "/home/imad/.cache/uv/interpreter-v4"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/vllm/modelinfos"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part40"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part12"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part10"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part20"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part41"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part47"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part29"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part46"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part1"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part34"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part31"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part23"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part9"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part26"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part15"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part25"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part5"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part49"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part42"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part38"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part3"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part33"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part8"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part2"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part4"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part37"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part13"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part17"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part11"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part36"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part27"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part45"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part43"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part7"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part6"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part32"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part19"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part39"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part22"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part44"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part30"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part21"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part24"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part14"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part16"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part35"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part18"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part28"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/mesa_shader_cache_db/part48"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/rhythmbox/album-art"
+      },
+      {
+        "allocated_bytes": 12288,
+        "path": "/home/imad/.cache/Microsoft"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/gnome-desktop-thumbnailer"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/rhythmbox/alternate-toolbar"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/Microsoft/DeveloperTools"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/ubuntu-report"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/memos"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/sources"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/mail"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/tasks"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/addressbook"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/evolution/calendar"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/home/imad/.cache/warp"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/uv/sdists-v9"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/ibus-table"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/gnome-desktop-thumbnailer/gstreamer-1.0"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/gvfsd"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/sessions"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/home/imad/.cache/warp/1.13.0"
+      }
+    ],
+    "stage2-hf-usage.tsv": [
+      {
+        "allocated_bytes": 40055189504,
+        "path": "/srv/pgx/users/imad/hf_cache"
+      },
+      {
+        "allocated_bytes": 32444166144,
+        "path": "/srv/pgx/users/imad/hf_cache/hub"
+      },
+      {
+        "allocated_bytes": 32269033472,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8"
+      },
+      {
+        "allocated_bytes": 7509446656,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen2.5-VL-3B-Instruct"
+      },
+      {
+        "allocated_bytes": 7509417984,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen2.5-VL-3B-Instruct/blobs"
+      },
+      {
+        "allocated_bytes": 134582272,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/models--unsloth--bge-small-en-v1.5"
+      },
+      {
+        "allocated_bytes": 101343232,
+        "path": "/srv/pgx/users/imad/hf_cache/xet"
+      },
+      {
+        "allocated_bytes": 85037056,
+        "path": "/srv/pgx/users/imad/hf_cache/xet/https___cas_serv-tGqkUaZf_CBPHQ6h"
+      },
+      {
+        "allocated_bytes": 27734016,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/datasets--Imadken--af-instruct-controlled-recovery-data-20261110"
+      },
+      {
+        "allocated_bytes": 16302080,
+        "path": "/srv/pgx/users/imad/hf_cache/xet/logs"
+      },
+      {
+        "allocated_bytes": 11542528,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/models--Qwen--Qwen2.5-VL-3B-Instruct"
+      },
+      {
+        "allocated_bytes": 1220608,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/models--ggml-org--models"
+      },
+      {
+        "allocated_bytes": 172032,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8"
+      },
+      {
+        "allocated_bytes": 135168,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8/blobs"
+      },
+      {
+        "allocated_bytes": 40960,
+        "path": "/srv/pgx/users/imad/hf_cache/hub/.locks"
+      },
+      {
+        "allocated_bytes": 24576,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8/snapshots"
+      },
+      {
+        "allocated_bytes": 16384,
+        "path": "/srv/pgx/users/imad/hf_cache/.locks"
+      },
+      {
+        "allocated_bytes": 16384,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen2.5-VL-3B-Instruct/snapshots"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8/trees"
+      },
+      {
+        "allocated_bytes": 8192,
+        "path": "/srv/pgx/users/imad/hf_cache/models--Qwen--Qwen2.5-VL-3B-Instruct/refs"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/.locks/models--Qwen--Qwen3-VL-30B-A3B-Instruct"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/.locks/models--Qwen--Qwen3-VL-30B-A3B-Instruct-FP8"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/.locks/models--Qwen--Qwen2.5-VL-3B-Instruct"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/assets"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/blobs"
+      },
+      {
+        "allocated_bytes": 4096,
+        "path": "/srv/pgx/users/imad/hf_cache/datasets"
+      }
+    ]
+  },
+  "scope_note": "Category sizes are not additive with parent-directory totals. Symlinks are counted separately; no NAS tree is scanned recursively.",
+  "model_cache_environment": {
+    "HF_HOME": "/srv/pgx/users/imad/hf_cache",
+    "HF_HUB_CACHE": "/srv/pgx/users/imad/hf_cache/hub",
+    "TRANSFORMERS_CACHE": "/srv/pgx/users/imad/hf_cache/hub",
+    "TORCH_HOME": "/mnt/Sirius/PGX/torch_cache"
+  },
+  "production_launched": false
+}

@@ -1,0 +1,9 @@
+{
+  "MemFree": "41602992 kB",
+  "MemAvailable": "50333496 kB",
+  "Cached": "8722788 kB",
+  "SReclaimable": "1254132 kB",
+  "cuda_free_bytes": 42326540288,
+  "cuda_total_bytes": 128451948544,
+  "one_element_cuda_allocation": "passed"
+}

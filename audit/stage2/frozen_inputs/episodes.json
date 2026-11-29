@@ -1,0 +1,5502 @@
+[
+  {
+    "episode_id": 0,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942026,
+    "action_seed": [
+      1942026,
+      0
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 1,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942027,
+    "action_seed": [
+      1942026,
+      1
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 2,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942028,
+    "action_seed": [
+      1942026,
+      2
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 3,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942029,
+    "action_seed": [
+      1942026,
+      3
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 4,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942030,
+    "action_seed": [
+      1942026,
+      4
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 5,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942031,
+    "action_seed": [
+      1942026,
+      5
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 6,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942032,
+    "action_seed": [
+      1942026,
+      6
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 7,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942033,
+    "action_seed": [
+      1942026,
+      7
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 8,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942034,
+    "action_seed": [
+      1942026,
+      8
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 9,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942035,
+    "action_seed": [
+      1942026,
+      9
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 10,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942036,
+    "action_seed": [
+      1942026,
+      10
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 11,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942037,
+    "action_seed": [
+      1942026,
+      11
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 12,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942038,
+    "action_seed": [
+      1942026,
+      12
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 13,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942039,
+    "action_seed": [
+      1942026,
+      13
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 14,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942040,
+    "action_seed": [
+      1942026,
+      14
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 15,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942041,
+    "action_seed": [
+      1942026,
+      15
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 16,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942042,
+    "action_seed": [
+      1942026,
+      16
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 17,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942043,
+    "action_seed": [
+      1942026,
+      17
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 18,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942044,
+    "action_seed": [
+      1942026,
+      18
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 19,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942045,
+    "action_seed": [
+      1942026,
+      19
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 20,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942046,
+    "action_seed": [
+      1942026,
+      20
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 21,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942047,
+    "action_seed": [
+      1942026,
+      21
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 22,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942048,
+    "action_seed": [
+      1942026,
+      22
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 23,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942049,
+    "action_seed": [
+      1942026,
+      23
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 24,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942050,
+    "action_seed": [
+      1942026,
+      24
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 25,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942051,
+    "action_seed": [
+      1942026,
+      25
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 26,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942052,
+    "action_seed": [
+      1942026,
+      26
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 27,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942053,
+    "action_seed": [
+      1942026,
+      27
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 28,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942054,
+    "action_seed": [
+      1942026,
+      28
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 29,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942055,
+    "action_seed": [
+      1942026,
+      29
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 30,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942056,
+    "action_seed": [
+      1942026,
+      30
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 31,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942057,
+    "action_seed": [
+      1942026,
+      31
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 32,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942058,
+    "action_seed": [
+      1942026,
+      32
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 33,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942059,
+    "action_seed": [
+      1942026,
+      33
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 34,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942060,
+    "action_seed": [
+      1942026,
+      34
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 35,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942061,
+    "action_seed": [
+      1942026,
+      35
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 36,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942062,
+    "action_seed": [
+      1942026,
+      36
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 37,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942063,
+    "action_seed": [
+      1942026,
+      37
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 38,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942064,
+    "action_seed": [
+      1942026,
+      38
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 39,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942065,
+    "action_seed": [
+      1942026,
+      39
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 40,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942066,
+    "action_seed": [
+      1942026,
+      40
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 41,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942067,
+    "action_seed": [
+      1942026,
+      41
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 42,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942068,
+    "action_seed": [
+      1942026,
+      42
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 43,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942069,
+    "action_seed": [
+      1942026,
+      43
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 44,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942070,
+    "action_seed": [
+      1942026,
+      44
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 45,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942071,
+    "action_seed": [
+      1942026,
+      45
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 46,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942072,
+    "action_seed": [
+      1942026,
+      46
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 47,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942073,
+    "action_seed": [
+      1942026,
+      47
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 48,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942074,
+    "action_seed": [
+      1942026,
+      48
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 49,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942075,
+    "action_seed": [
+      1942026,
+      49
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 50,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942076,
+    "action_seed": [
+      1942026,
+      50
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 51,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942077,
+    "action_seed": [
+      1942026,
+      51
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 52,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942078,
+    "action_seed": [
+      1942026,
+      52
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 53,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942079,
+    "action_seed": [
+      1942026,
+      53
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 54,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942080,
+    "action_seed": [
+      1942026,
+      54
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 55,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942081,
+    "action_seed": [
+      1942026,
+      55
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 56,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942082,
+    "action_seed": [
+      1942026,
+      56
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 57,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942083,
+    "action_seed": [
+      1942026,
+      57
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 58,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942084,
+    "action_seed": [
+      1942026,
+      58
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 59,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942085,
+    "action_seed": [
+      1942026,
+      59
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 60,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942086,
+    "action_seed": [
+      1942026,
+      60
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 61,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942087,
+    "action_seed": [
+      1942026,
+      61
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 62,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942088,
+    "action_seed": [
+      1942026,
+      62
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 63,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942089,
+    "action_seed": [
+      1942026,
+      63
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 64,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942090,
+    "action_seed": [
+      1942026,
+      64
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 65,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942091,
+    "action_seed": [
+      1942026,
+      65
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 66,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942092,
+    "action_seed": [
+      1942026,
+      66
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 67,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942093,
+    "action_seed": [
+      1942026,
+      67
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 68,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942094,
+    "action_seed": [
+      1942026,
+      68
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 69,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942095,
+    "action_seed": [
+      1942026,
+      69
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 70,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942096,
+    "action_seed": [
+      1942026,
+      70
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 71,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942097,
+    "action_seed": [
+      1942026,
+      71
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 72,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942098,
+    "action_seed": [
+      1942026,
+      72
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 73,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942099,
+    "action_seed": [
+      1942026,
+      73
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 74,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942100,
+    "action_seed": [
+      1942026,
+      74
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 75,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942101,
+    "action_seed": [
+      1942026,
+      75
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 76,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942102,
+    "action_seed": [
+      1942026,
+      76
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 77,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942103,
+    "action_seed": [
+      1942026,
+      77
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 78,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942104,
+    "action_seed": [
+      1942026,
+      78
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 79,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942105,
+    "action_seed": [
+      1942026,
+      79
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 80,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942106,
+    "action_seed": [
+      1942026,
+      80
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 81,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942107,
+    "action_seed": [
+      1942026,
+      81
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 82,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942108,
+    "action_seed": [
+      1942026,
+      82
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 83,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942109,
+    "action_seed": [
+      1942026,
+      83
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 84,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942110,
+    "action_seed": [
+      1942026,
+      84
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 85,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942111,
+    "action_seed": [
+      1942026,
+      85
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 86,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942112,
+    "action_seed": [
+      1942026,
+      86
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 87,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942113,
+    "action_seed": [
+      1942026,
+      87
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 88,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942114,
+    "action_seed": [
+      1942026,
+      88
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 89,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942115,
+    "action_seed": [
+      1942026,
+      89
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 90,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942116,
+    "action_seed": [
+      1942026,
+      90
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 91,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942117,
+    "action_seed": [
+      1942026,
+      91
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 92,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942118,
+    "action_seed": [
+      1942026,
+      92
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 93,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942119,
+    "action_seed": [
+      1942026,
+      93
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 94,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942120,
+    "action_seed": [
+      1942026,
+      94
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 95,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942121,
+    "action_seed": [
+      1942026,
+      95
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 96,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942122,
+    "action_seed": [
+      1942026,
+      96
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 97,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942123,
+    "action_seed": [
+      1942026,
+      97
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 98,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942124,
+    "action_seed": [
+      1942026,
+      98
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 99,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942125,
+    "action_seed": [
+      1942026,
+      99
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 100,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942126,
+    "action_seed": [
+      1942026,
+      100
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 101,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942127,
+    "action_seed": [
+      1942026,
+      101
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 102,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942128,
+    "action_seed": [
+      1942026,
+      102
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 103,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942129,
+    "action_seed": [
+      1942026,
+      103
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 104,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942130,
+    "action_seed": [
+      1942026,
+      104
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 105,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942131,
+    "action_seed": [
+      1942026,
+      105
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 106,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942132,
+    "action_seed": [
+      1942026,
+      106
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 107,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942133,
+    "action_seed": [
+      1942026,
+      107
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 108,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942134,
+    "action_seed": [
+      1942026,
+      108
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 109,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942135,
+    "action_seed": [
+      1942026,
+      109
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 110,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942136,
+    "action_seed": [
+      1942026,
+      110
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 111,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942137,
+    "action_seed": [
+      1942026,
+      111
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 112,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942138,
+    "action_seed": [
+      1942026,
+      112
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 113,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942139,
+    "action_seed": [
+      1942026,
+      113
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 114,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942140,
+    "action_seed": [
+      1942026,
+      114
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 115,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942141,
+    "action_seed": [
+      1942026,
+      115
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 116,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942142,
+    "action_seed": [
+      1942026,
+      116
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 117,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942143,
+    "action_seed": [
+      1942026,
+      117
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 118,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942144,
+    "action_seed": [
+      1942026,
+      118
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 119,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942145,
+    "action_seed": [
+      1942026,
+      119
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 120,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942146,
+    "action_seed": [
+      1942026,
+      120
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 121,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942147,
+    "action_seed": [
+      1942026,
+      121
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 122,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942148,
+    "action_seed": [
+      1942026,
+      122
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 123,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942149,
+    "action_seed": [
+      1942026,
+      123
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 124,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942150,
+    "action_seed": [
+      1942026,
+      124
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 125,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942151,
+    "action_seed": [
+      1942026,
+      125
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 126,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942152,
+    "action_seed": [
+      1942026,
+      126
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 127,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942153,
+    "action_seed": [
+      1942026,
+      127
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 128,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942154,
+    "action_seed": [
+      1942026,
+      128
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 129,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942155,
+    "action_seed": [
+      1942026,
+      129
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 130,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942156,
+    "action_seed": [
+      1942026,
+      130
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 131,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942157,
+    "action_seed": [
+      1942026,
+      131
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 132,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942158,
+    "action_seed": [
+      1942026,
+      132
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 133,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942159,
+    "action_seed": [
+      1942026,
+      133
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 134,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942160,
+    "action_seed": [
+      1942026,
+      134
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 135,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942161,
+    "action_seed": [
+      1942026,
+      135
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 136,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942162,
+    "action_seed": [
+      1942026,
+      136
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 137,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942163,
+    "action_seed": [
+      1942026,
+      137
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 138,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942164,
+    "action_seed": [
+      1942026,
+      138
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 139,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942165,
+    "action_seed": [
+      1942026,
+      139
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 140,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942166,
+    "action_seed": [
+      1942026,
+      140
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 141,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942167,
+    "action_seed": [
+      1942026,
+      141
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 142,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942168,
+    "action_seed": [
+      1942026,
+      142
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 143,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942169,
+    "action_seed": [
+      1942026,
+      143
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 144,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942170,
+    "action_seed": [
+      1942026,
+      144
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 145,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942171,
+    "action_seed": [
+      1942026,
+      145
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 146,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942172,
+    "action_seed": [
+      1942026,
+      146
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 147,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942173,
+    "action_seed": [
+      1942026,
+      147
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 148,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942174,
+    "action_seed": [
+      1942026,
+      148
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 149,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942175,
+    "action_seed": [
+      1942026,
+      149
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 150,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942176,
+    "action_seed": [
+      1942026,
+      150
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 151,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942177,
+    "action_seed": [
+      1942026,
+      151
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 152,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942178,
+    "action_seed": [
+      1942026,
+      152
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 153,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942179,
+    "action_seed": [
+      1942026,
+      153
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 154,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942180,
+    "action_seed": [
+      1942026,
+      154
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 155,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942181,
+    "action_seed": [
+      1942026,
+      155
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 156,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942182,
+    "action_seed": [
+      1942026,
+      156
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 157,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942183,
+    "action_seed": [
+      1942026,
+      157
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 158,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942184,
+    "action_seed": [
+      1942026,
+      158
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 159,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942185,
+    "action_seed": [
+      1942026,
+      159
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 160,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942186,
+    "action_seed": [
+      1942026,
+      160
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 161,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942187,
+    "action_seed": [
+      1942026,
+      161
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 162,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942188,
+    "action_seed": [
+      1942026,
+      162
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 163,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942189,
+    "action_seed": [
+      1942026,
+      163
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 164,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942190,
+    "action_seed": [
+      1942026,
+      164
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 165,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942191,
+    "action_seed": [
+      1942026,
+      165
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 166,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942192,
+    "action_seed": [
+      1942026,
+      166
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 167,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942193,
+    "action_seed": [
+      1942026,
+      167
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 168,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942194,
+    "action_seed": [
+      1942026,
+      168
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 169,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942195,
+    "action_seed": [
+      1942026,
+      169
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 170,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942196,
+    "action_seed": [
+      1942026,
+      170
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 171,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942197,
+    "action_seed": [
+      1942026,
+      171
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 172,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942198,
+    "action_seed": [
+      1942026,
+      172
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 173,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942199,
+    "action_seed": [
+      1942026,
+      173
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 174,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942200,
+    "action_seed": [
+      1942026,
+      174
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 175,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942201,
+    "action_seed": [
+      1942026,
+      175
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 176,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942202,
+    "action_seed": [
+      1942026,
+      176
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 177,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942203,
+    "action_seed": [
+      1942026,
+      177
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 178,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942204,
+    "action_seed": [
+      1942026,
+      178
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 179,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942205,
+    "action_seed": [
+      1942026,
+      179
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 180,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942206,
+    "action_seed": [
+      1942026,
+      180
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 181,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942207,
+    "action_seed": [
+      1942026,
+      181
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 182,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942208,
+    "action_seed": [
+      1942026,
+      182
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 183,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942209,
+    "action_seed": [
+      1942026,
+      183
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 184,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942210,
+    "action_seed": [
+      1942026,
+      184
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 185,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942211,
+    "action_seed": [
+      1942026,
+      185
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 186,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942212,
+    "action_seed": [
+      1942026,
+      186
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 187,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942213,
+    "action_seed": [
+      1942026,
+      187
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 188,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942214,
+    "action_seed": [
+      1942026,
+      188
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 189,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942215,
+    "action_seed": [
+      1942026,
+      189
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 190,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942216,
+    "action_seed": [
+      1942026,
+      190
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 191,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942217,
+    "action_seed": [
+      1942026,
+      191
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 192,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942218,
+    "action_seed": [
+      1942026,
+      192
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 193,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942219,
+    "action_seed": [
+      1942026,
+      193
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 194,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942220,
+    "action_seed": [
+      1942026,
+      194
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 195,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942221,
+    "action_seed": [
+      1942026,
+      195
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 196,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942222,
+    "action_seed": [
+      1942026,
+      196
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 197,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942223,
+    "action_seed": [
+      1942026,
+      197
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 198,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942224,
+    "action_seed": [
+      1942026,
+      198
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 199,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942225,
+    "action_seed": [
+      1942026,
+      199
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 200,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942226,
+    "action_seed": [
+      1942026,
+      200
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 201,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942227,
+    "action_seed": [
+      1942026,
+      201
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 202,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942228,
+    "action_seed": [
+      1942026,
+      202
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 203,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942229,
+    "action_seed": [
+      1942026,
+      203
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 204,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942230,
+    "action_seed": [
+      1942026,
+      204
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 205,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942231,
+    "action_seed": [
+      1942026,
+      205
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 206,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942232,
+    "action_seed": [
+      1942026,
+      206
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 207,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942233,
+    "action_seed": [
+      1942026,
+      207
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 208,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942234,
+    "action_seed": [
+      1942026,
+      208
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 209,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942235,
+    "action_seed": [
+      1942026,
+      209
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 210,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942236,
+    "action_seed": [
+      1942026,
+      210
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 211,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942237,
+    "action_seed": [
+      1942026,
+      211
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 212,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942238,
+    "action_seed": [
+      1942026,
+      212
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 213,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942239,
+    "action_seed": [
+      1942026,
+      213
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 214,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942240,
+    "action_seed": [
+      1942026,
+      214
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 215,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942241,
+    "action_seed": [
+      1942026,
+      215
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 216,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942242,
+    "action_seed": [
+      1942026,
+      216
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 217,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942243,
+    "action_seed": [
+      1942026,
+      217
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 218,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942244,
+    "action_seed": [
+      1942026,
+      218
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 219,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942245,
+    "action_seed": [
+      1942026,
+      219
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 220,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942246,
+    "action_seed": [
+      1942026,
+      220
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 221,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942247,
+    "action_seed": [
+      1942026,
+      221
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 222,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942248,
+    "action_seed": [
+      1942026,
+      222
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 223,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942249,
+    "action_seed": [
+      1942026,
+      223
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 224,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942250,
+    "action_seed": [
+      1942026,
+      224
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 225,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942251,
+    "action_seed": [
+      1942026,
+      225
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 226,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942252,
+    "action_seed": [
+      1942026,
+      226
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 227,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942253,
+    "action_seed": [
+      1942026,
+      227
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 228,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942254,
+    "action_seed": [
+      1942026,
+      228
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 229,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942255,
+    "action_seed": [
+      1942026,
+      229
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 230,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942256,
+    "action_seed": [
+      1942026,
+      230
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 231,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942257,
+    "action_seed": [
+      1942026,
+      231
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 232,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942258,
+    "action_seed": [
+      1942026,
+      232
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 233,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942259,
+    "action_seed": [
+      1942026,
+      233
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 234,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942260,
+    "action_seed": [
+      1942026,
+      234
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 235,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942261,
+    "action_seed": [
+      1942026,
+      235
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 236,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942262,
+    "action_seed": [
+      1942026,
+      236
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 237,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942263,
+    "action_seed": [
+      1942026,
+      237
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 238,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942264,
+    "action_seed": [
+      1942026,
+      238
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 239,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942265,
+    "action_seed": [
+      1942026,
+      239
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 240,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942266,
+    "action_seed": [
+      1942026,
+      240
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 241,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942267,
+    "action_seed": [
+      1942026,
+      241
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 242,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942268,
+    "action_seed": [
+      1942026,
+      242
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 243,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942269,
+    "action_seed": [
+      1942026,
+      243
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 244,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942270,
+    "action_seed": [
+      1942026,
+      244
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 245,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942271,
+    "action_seed": [
+      1942026,
+      245
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 246,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942272,
+    "action_seed": [
+      1942026,
+      246
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 247,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942273,
+    "action_seed": [
+      1942026,
+      247
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 248,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942274,
+    "action_seed": [
+      1942026,
+      248
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 249,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942275,
+    "action_seed": [
+      1942026,
+      249
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 250,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942276,
+    "action_seed": [
+      1942026,
+      250
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 251,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942277,
+    "action_seed": [
+      1942026,
+      251
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 252,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942278,
+    "action_seed": [
+      1942026,
+      252
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 253,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942279,
+    "action_seed": [
+      1942026,
+      253
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 254,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942280,
+    "action_seed": [
+      1942026,
+      254
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 255,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942281,
+    "action_seed": [
+      1942026,
+      255
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 256,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942282,
+    "action_seed": [
+      1942026,
+      256
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 257,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942283,
+    "action_seed": [
+      1942026,
+      257
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 258,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942284,
+    "action_seed": [
+      1942026,
+      258
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 259,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942285,
+    "action_seed": [
+      1942026,
+      259
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 260,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942286,
+    "action_seed": [
+      1942026,
+      260
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 261,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942287,
+    "action_seed": [
+      1942026,
+      261
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 262,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942288,
+    "action_seed": [
+      1942026,
+      262
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 263,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942289,
+    "action_seed": [
+      1942026,
+      263
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 264,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942290,
+    "action_seed": [
+      1942026,
+      264
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 265,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942291,
+    "action_seed": [
+      1942026,
+      265
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 266,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942292,
+    "action_seed": [
+      1942026,
+      266
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 267,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942293,
+    "action_seed": [
+      1942026,
+      267
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 268,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942294,
+    "action_seed": [
+      1942026,
+      268
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 269,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942295,
+    "action_seed": [
+      1942026,
+      269
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 270,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942296,
+    "action_seed": [
+      1942026,
+      270
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 271,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942297,
+    "action_seed": [
+      1942026,
+      271
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 272,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942298,
+    "action_seed": [
+      1942026,
+      272
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 273,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942299,
+    "action_seed": [
+      1942026,
+      273
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 274,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942300,
+    "action_seed": [
+      1942026,
+      274
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 275,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942301,
+    "action_seed": [
+      1942026,
+      275
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 276,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942302,
+    "action_seed": [
+      1942026,
+      276
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 277,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942303,
+    "action_seed": [
+      1942026,
+      277
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 278,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942304,
+    "action_seed": [
+      1942026,
+      278
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 279,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942305,
+    "action_seed": [
+      1942026,
+      279
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 280,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942306,
+    "action_seed": [
+      1942026,
+      280
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 281,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942307,
+    "action_seed": [
+      1942026,
+      281
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 282,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942308,
+    "action_seed": [
+      1942026,
+      282
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 283,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942309,
+    "action_seed": [
+      1942026,
+      283
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 284,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942310,
+    "action_seed": [
+      1942026,
+      284
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 285,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942311,
+    "action_seed": [
+      1942026,
+      285
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 286,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942312,
+    "action_seed": [
+      1942026,
+      286
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 287,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942313,
+    "action_seed": [
+      1942026,
+      287
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 288,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942314,
+    "action_seed": [
+      1942026,
+      288
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 289,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942315,
+    "action_seed": [
+      1942026,
+      289
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 290,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942316,
+    "action_seed": [
+      1942026,
+      290
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 291,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942317,
+    "action_seed": [
+      1942026,
+      291
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 292,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942318,
+    "action_seed": [
+      1942026,
+      292
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 293,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942319,
+    "action_seed": [
+      1942026,
+      293
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 294,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942320,
+    "action_seed": [
+      1942026,
+      294
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 295,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942321,
+    "action_seed": [
+      1942026,
+      295
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 296,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942322,
+    "action_seed": [
+      1942026,
+      296
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 297,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942323,
+    "action_seed": [
+      1942026,
+      297
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 298,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942324,
+    "action_seed": [
+      1942026,
+      298
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 299,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942325,
+    "action_seed": [
+      1942026,
+      299
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 300,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942326,
+    "action_seed": [
+      1942026,
+      300
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 301,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942327,
+    "action_seed": [
+      1942026,
+      301
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 302,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942328,
+    "action_seed": [
+      1942026,
+      302
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 303,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942329,
+    "action_seed": [
+      1942026,
+      303
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 304,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942330,
+    "action_seed": [
+      1942026,
+      304
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 305,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942331,
+    "action_seed": [
+      1942026,
+      305
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 306,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942332,
+    "action_seed": [
+      1942026,
+      306
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 307,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942333,
+    "action_seed": [
+      1942026,
+      307
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 308,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942334,
+    "action_seed": [
+      1942026,
+      308
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 309,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942335,
+    "action_seed": [
+      1942026,
+      309
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 310,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942336,
+    "action_seed": [
+      1942026,
+      310
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 311,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942337,
+    "action_seed": [
+      1942026,
+      311
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 312,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942338,
+    "action_seed": [
+      1942026,
+      312
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 313,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942339,
+    "action_seed": [
+      1942026,
+      313
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 314,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942340,
+    "action_seed": [
+      1942026,
+      314
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 315,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942341,
+    "action_seed": [
+      1942026,
+      315
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 316,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942342,
+    "action_seed": [
+      1942026,
+      316
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 317,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942343,
+    "action_seed": [
+      1942026,
+      317
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 318,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942344,
+    "action_seed": [
+      1942026,
+      318
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 319,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942345,
+    "action_seed": [
+      1942026,
+      319
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 320,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942346,
+    "action_seed": [
+      1942026,
+      320
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 321,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942347,
+    "action_seed": [
+      1942026,
+      321
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 322,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942348,
+    "action_seed": [
+      1942026,
+      322
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 323,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942349,
+    "action_seed": [
+      1942026,
+      323
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 324,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942350,
+    "action_seed": [
+      1942026,
+      324
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 325,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942351,
+    "action_seed": [
+      1942026,
+      325
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 326,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942352,
+    "action_seed": [
+      1942026,
+      326
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 327,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942353,
+    "action_seed": [
+      1942026,
+      327
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 328,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942354,
+    "action_seed": [
+      1942026,
+      328
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 329,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942355,
+    "action_seed": [
+      1942026,
+      329
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 330,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942356,
+    "action_seed": [
+      1942026,
+      330
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 331,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942357,
+    "action_seed": [
+      1942026,
+      331
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 332,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942358,
+    "action_seed": [
+      1942026,
+      332
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 333,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942359,
+    "action_seed": [
+      1942026,
+      333
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 334,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942360,
+    "action_seed": [
+      1942026,
+      334
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 335,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942361,
+    "action_seed": [
+      1942026,
+      335
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 336,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942362,
+    "action_seed": [
+      1942026,
+      336
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 337,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942363,
+    "action_seed": [
+      1942026,
+      337
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 338,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942364,
+    "action_seed": [
+      1942026,
+      338
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 339,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942365,
+    "action_seed": [
+      1942026,
+      339
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 340,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942366,
+    "action_seed": [
+      1942026,
+      340
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 341,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942367,
+    "action_seed": [
+      1942026,
+      341
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 342,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942368,
+    "action_seed": [
+      1942026,
+      342
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 343,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942369,
+    "action_seed": [
+      1942026,
+      343
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 344,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942370,
+    "action_seed": [
+      1942026,
+      344
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 345,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942371,
+    "action_seed": [
+      1942026,
+      345
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 346,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942372,
+    "action_seed": [
+      1942026,
+      346
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 347,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942373,
+    "action_seed": [
+      1942026,
+      347
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 348,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942374,
+    "action_seed": [
+      1942026,
+      348
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 349,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942375,
+    "action_seed": [
+      1942026,
+      349
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 350,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942376,
+    "action_seed": [
+      1942026,
+      350
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 351,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942377,
+    "action_seed": [
+      1942026,
+      351
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 352,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942378,
+    "action_seed": [
+      1942026,
+      352
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 353,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942379,
+    "action_seed": [
+      1942026,
+      353
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 354,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942380,
+    "action_seed": [
+      1942026,
+      354
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 355,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942381,
+    "action_seed": [
+      1942026,
+      355
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 356,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942382,
+    "action_seed": [
+      1942026,
+      356
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 357,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942383,
+    "action_seed": [
+      1942026,
+      357
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 358,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942384,
+    "action_seed": [
+      1942026,
+      358
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 359,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942385,
+    "action_seed": [
+      1942026,
+      359
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 360,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942386,
+    "action_seed": [
+      1942026,
+      360
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 361,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942387,
+    "action_seed": [
+      1942026,
+      361
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 362,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942388,
+    "action_seed": [
+      1942026,
+      362
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 363,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942389,
+    "action_seed": [
+      1942026,
+      363
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 364,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942390,
+    "action_seed": [
+      1942026,
+      364
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 365,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942391,
+    "action_seed": [
+      1942026,
+      365
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 366,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942392,
+    "action_seed": [
+      1942026,
+      366
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 367,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942393,
+    "action_seed": [
+      1942026,
+      367
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 368,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942394,
+    "action_seed": [
+      1942026,
+      368
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 369,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942395,
+    "action_seed": [
+      1942026,
+      369
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 370,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942396,
+    "action_seed": [
+      1942026,
+      370
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 371,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942397,
+    "action_seed": [
+      1942026,
+      371
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 372,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942398,
+    "action_seed": [
+      1942026,
+      372
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 373,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942399,
+    "action_seed": [
+      1942026,
+      373
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 374,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942400,
+    "action_seed": [
+      1942026,
+      374
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 375,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942401,
+    "action_seed": [
+      1942026,
+      375
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 376,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942402,
+    "action_seed": [
+      1942026,
+      376
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 377,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942403,
+    "action_seed": [
+      1942026,
+      377
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 378,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942404,
+    "action_seed": [
+      1942026,
+      378
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 379,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942405,
+    "action_seed": [
+      1942026,
+      379
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 380,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942406,
+    "action_seed": [
+      1942026,
+      380
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 381,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942407,
+    "action_seed": [
+      1942026,
+      381
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 382,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942408,
+    "action_seed": [
+      1942026,
+      382
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 383,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942409,
+    "action_seed": [
+      1942026,
+      383
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 384,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942410,
+    "action_seed": [
+      1942026,
+      384
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 385,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942411,
+    "action_seed": [
+      1942026,
+      385
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 386,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942412,
+    "action_seed": [
+      1942026,
+      386
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 387,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942413,
+    "action_seed": [
+      1942026,
+      387
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 388,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942414,
+    "action_seed": [
+      1942026,
+      388
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 389,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942415,
+    "action_seed": [
+      1942026,
+      389
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 390,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942416,
+    "action_seed": [
+      1942026,
+      390
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 391,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942417,
+    "action_seed": [
+      1942026,
+      391
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 392,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942418,
+    "action_seed": [
+      1942026,
+      392
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 393,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942419,
+    "action_seed": [
+      1942026,
+      393
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 394,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942420,
+    "action_seed": [
+      1942026,
+      394
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 395,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942421,
+    "action_seed": [
+      1942026,
+      395
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 396,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942422,
+    "action_seed": [
+      1942026,
+      396
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 397,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942423,
+    "action_seed": [
+      1942026,
+      397
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 398,
+    "split": "train",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942424,
+    "action_seed": [
+      1942026,
+      398
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 399,
+    "split": "train",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942425,
+    "action_seed": [
+      1942026,
+      399
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 400,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942426,
+    "action_seed": [
+      1942026,
+      400
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 401,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942427,
+    "action_seed": [
+      1942026,
+      401
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 402,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942428,
+    "action_seed": [
+      1942026,
+      402
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 403,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942429,
+    "action_seed": [
+      1942026,
+      403
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 404,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942430,
+    "action_seed": [
+      1942026,
+      404
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 405,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942431,
+    "action_seed": [
+      1942026,
+      405
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 406,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942432,
+    "action_seed": [
+      1942026,
+      406
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 407,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942433,
+    "action_seed": [
+      1942026,
+      407
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 408,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942434,
+    "action_seed": [
+      1942026,
+      408
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 409,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942435,
+    "action_seed": [
+      1942026,
+      409
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 410,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942436,
+    "action_seed": [
+      1942026,
+      410
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 411,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942437,
+    "action_seed": [
+      1942026,
+      411
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 412,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942438,
+    "action_seed": [
+      1942026,
+      412
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 413,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942439,
+    "action_seed": [
+      1942026,
+      413
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 414,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942440,
+    "action_seed": [
+      1942026,
+      414
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 415,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942441,
+    "action_seed": [
+      1942026,
+      415
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 416,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942442,
+    "action_seed": [
+      1942026,
+      416
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 417,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942443,
+    "action_seed": [
+      1942026,
+      417
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 418,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942444,
+    "action_seed": [
+      1942026,
+      418
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 419,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942445,
+    "action_seed": [
+      1942026,
+      419
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 420,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942446,
+    "action_seed": [
+      1942026,
+      420
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 421,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942447,
+    "action_seed": [
+      1942026,
+      421
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 422,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942448,
+    "action_seed": [
+      1942026,
+      422
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 423,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942449,
+    "action_seed": [
+      1942026,
+      423
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 424,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942450,
+    "action_seed": [
+      1942026,
+      424
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 425,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942451,
+    "action_seed": [
+      1942026,
+      425
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 426,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942452,
+    "action_seed": [
+      1942026,
+      426
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 427,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942453,
+    "action_seed": [
+      1942026,
+      427
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 428,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942454,
+    "action_seed": [
+      1942026,
+      428
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 429,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942455,
+    "action_seed": [
+      1942026,
+      429
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 430,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942456,
+    "action_seed": [
+      1942026,
+      430
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 431,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942457,
+    "action_seed": [
+      1942026,
+      431
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 432,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942458,
+    "action_seed": [
+      1942026,
+      432
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 433,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942459,
+    "action_seed": [
+      1942026,
+      433
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 434,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942460,
+    "action_seed": [
+      1942026,
+      434
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 435,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942461,
+    "action_seed": [
+      1942026,
+      435
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 436,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942462,
+    "action_seed": [
+      1942026,
+      436
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 437,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942463,
+    "action_seed": [
+      1942026,
+      437
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 438,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942464,
+    "action_seed": [
+      1942026,
+      438
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 439,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942465,
+    "action_seed": [
+      1942026,
+      439
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 440,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942466,
+    "action_seed": [
+      1942026,
+      440
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 441,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942467,
+    "action_seed": [
+      1942026,
+      441
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 442,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942468,
+    "action_seed": [
+      1942026,
+      442
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 443,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942469,
+    "action_seed": [
+      1942026,
+      443
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 444,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942470,
+    "action_seed": [
+      1942026,
+      444
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 445,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942471,
+    "action_seed": [
+      1942026,
+      445
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 446,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942472,
+    "action_seed": [
+      1942026,
+      446
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 447,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942473,
+    "action_seed": [
+      1942026,
+      447
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 448,
+    "split": "development",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942474,
+    "action_seed": [
+      1942026,
+      448
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 449,
+    "split": "development",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942475,
+    "action_seed": [
+      1942026,
+      449
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 450,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942476,
+    "action_seed": [
+      1942026,
+      450
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 451,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942477,
+    "action_seed": [
+      1942026,
+      451
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 452,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942478,
+    "action_seed": [
+      1942026,
+      452
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 453,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942479,
+    "action_seed": [
+      1942026,
+      453
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 454,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942480,
+    "action_seed": [
+      1942026,
+      454
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 455,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942481,
+    "action_seed": [
+      1942026,
+      455
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 456,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942482,
+    "action_seed": [
+      1942026,
+      456
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 457,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942483,
+    "action_seed": [
+      1942026,
+      457
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 458,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942484,
+    "action_seed": [
+      1942026,
+      458
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 459,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942485,
+    "action_seed": [
+      1942026,
+      459
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 460,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942486,
+    "action_seed": [
+      1942026,
+      460
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 461,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942487,
+    "action_seed": [
+      1942026,
+      461
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 462,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942488,
+    "action_seed": [
+      1942026,
+      462
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 463,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942489,
+    "action_seed": [
+      1942026,
+      463
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 464,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942490,
+    "action_seed": [
+      1942026,
+      464
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 465,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942491,
+    "action_seed": [
+      1942026,
+      465
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 466,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942492,
+    "action_seed": [
+      1942026,
+      466
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 467,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942493,
+    "action_seed": [
+      1942026,
+      467
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 468,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942494,
+    "action_seed": [
+      1942026,
+      468
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 469,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942495,
+    "action_seed": [
+      1942026,
+      469
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 470,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942496,
+    "action_seed": [
+      1942026,
+      470
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 471,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942497,
+    "action_seed": [
+      1942026,
+      471
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 472,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942498,
+    "action_seed": [
+      1942026,
+      472
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 473,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942499,
+    "action_seed": [
+      1942026,
+      473
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 474,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942500,
+    "action_seed": [
+      1942026,
+      474
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 475,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942501,
+    "action_seed": [
+      1942026,
+      475
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 476,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942502,
+    "action_seed": [
+      1942026,
+      476
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 477,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942503,
+    "action_seed": [
+      1942026,
+      477
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 478,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942504,
+    "action_seed": [
+      1942026,
+      478
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 479,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942505,
+    "action_seed": [
+      1942026,
+      479
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 480,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942506,
+    "action_seed": [
+      1942026,
+      480
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 481,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942507,
+    "action_seed": [
+      1942026,
+      481
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 482,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942508,
+    "action_seed": [
+      1942026,
+      482
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 483,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942509,
+    "action_seed": [
+      1942026,
+      483
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 484,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942510,
+    "action_seed": [
+      1942026,
+      484
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 485,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942511,
+    "action_seed": [
+      1942026,
+      485
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 486,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942512,
+    "action_seed": [
+      1942026,
+      486
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 487,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942513,
+    "action_seed": [
+      1942026,
+      487
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 488,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942514,
+    "action_seed": [
+      1942026,
+      488
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 489,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942515,
+    "action_seed": [
+      1942026,
+      489
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 490,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942516,
+    "action_seed": [
+      1942026,
+      490
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 491,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942517,
+    "action_seed": [
+      1942026,
+      491
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 492,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942518,
+    "action_seed": [
+      1942026,
+      492
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 493,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942519,
+    "action_seed": [
+      1942026,
+      493
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 494,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942520,
+    "action_seed": [
+      1942026,
+      494
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 495,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942521,
+    "action_seed": [
+      1942026,
+      495
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 496,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942522,
+    "action_seed": [
+      1942026,
+      496
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 497,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942523,
+    "action_seed": [
+      1942026,
+      497
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 498,
+    "split": "evaluation",
+    "intended_reset": "free_motion",
+    "native_reset_seed": 1942524,
+    "action_seed": [
+      1942026,
+      498
+    ],
+    "retained_steps": 200
+  },
+  {
+    "episode_id": 499,
+    "split": "evaluation",
+    "intended_reset": "contact_attempt",
+    "native_reset_seed": 1942525,
+    "action_seed": [
+      1942026,
+      499
+    ],
+    "retained_steps": 200
+  }
+]

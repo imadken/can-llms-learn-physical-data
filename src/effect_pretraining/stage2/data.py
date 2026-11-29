@@ -9,7 +9,7 @@ import numpy as np
 from effect_pretraining.coordinates import endpoint_effect, nominal_effect
 from effect_pretraining.effect_scaling import fit_effect_transform
 from effect_pretraining.stage2.contracts import Stage2Config
-from effect_pretraining.stage2.storage import atomic_json, digest, read_json
+from effect_pretraining.stage2.storage import atomic_json, digest, read_json, verify_record
 
 
 def episode_schedule(config: Stage2Config) -> list[dict]:
@@ -28,6 +28,8 @@ def episode_schedule(config: Stage2Config) -> list[dict]:
 
 def demonstration_manifest(root: Path, config: Stage2Config) -> list[dict]:
     source = read_json(root / "audit/demonstration_split_manifest.json")
+    if [task["task_id"] for task in source] != list(range(10)):
+        raise ValueError("Demonstration tasks must retain the official task order")
     result = []
     for task in source:
         path = Path(task["demonstration_path"])
@@ -107,6 +109,8 @@ def reset_manifest(config: Stage2Config, demonstrations: list[dict]) -> dict:
     suite = benchmark.get_benchmark_dict()["libero_goal"]()
     tasks = []
     for task_id, task in enumerate(suite.tasks):
+        if demonstrations[task_id]["task_name"] != task.name:
+            raise ValueError("Demonstration/reset task identities differ")
         states = official_initial_states(suite, task_id)
         if len(states) < 50 or not np.isfinite(states[20:50]).all():
             raise ValueError("All 30 prescribed fresh reset entries must be valid")
@@ -165,13 +169,28 @@ def prepare_corpus_arrays(artifacts: Path, config: Stage2Config) -> dict:
         int(p.stem.split("_")[-1]): read_json(p)
         for p in (artifacts / "corpus/records").glob("episode_*.json")
     }
+    for split in ("train", "development", "evaluation"):
+        for category in ("free_motion", "contact_attempt"):
+            if not any(
+                item["split"] == split
+                and item["intended_reset"] == category
+                and records[item["episode_id"]]["status"] == "complete"
+                for item in schedule
+            ):
+                raise ValueError("A required numerical split/category has no valid episode")
     states, actions, nominal, measured, ids, contacts = [], [], [], [], [], []
     evaluation = []
+    heldout = {
+        key: []
+        for key in ("states", "actions", "nominal", "measured", "ids", "contact", "development")
+    }
     for item in schedule:
         episode = item["episode_id"]
         record = records[episode]
         if record["status"] != "complete":
             continue
+        for artifact in record["files"]:
+            verify_record(artifact)
         path = artifacts / "corpus/episodes" / f"episode_{episode:03d}.npz"
         with np.load(path, allow_pickle=False) as saved:
             for offset in range(len(saved["actions"]) - 15):
@@ -193,6 +212,15 @@ def prepare_corpus_arrays(artifacts: Path, config: Stage2Config) -> dict:
                     ids.append((episode, offset))
                     contacts.append(bool(saved["robot_object_contact"][offset : offset + 16].any()))
                 else:
+                    heldout["states"].append(coordinates.state(saved["states"][offset]))
+                    heldout["actions"].append(coordinates.action(chunk))
+                    heldout["nominal"].append(ideal)
+                    heldout["measured"].append(actual)
+                    heldout["ids"].append((episode, offset))
+                    heldout["contact"].append(
+                        bool(saved["robot_object_contact"][offset : offset + 16].any())
+                    )
+                    heldout["development"].append(item["split"] == "development")
                     evaluation.append(
                         {
                             "episode_id": episode,
@@ -220,6 +248,9 @@ def prepare_corpus_arrays(artifacts: Path, config: Stage2Config) -> dict:
     )
     atomic_json(artifacts / "effect_transform.json", transform.model_dump())
     atomic_json(artifacts / "heldout_windows.json", evaluation)
+    np.savez_compressed(
+        artifacts / "heldout_arrays.npz", **{k: np.asarray(v) for k, v in heldout.items()}
+    )
     return {
         "training_windows": len(ids),
         "arrays_sha256": digest(output),

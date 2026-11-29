@@ -101,9 +101,10 @@ are preserved. No remote push is part of this workflow.
 ## Stage 2 tiered storage
 
 Storage preparation is separate from production authorization. The operational policy
-is `configs/stage2_storage.json`; `production_reviewed` remains false. The interrupted
-Stage 2 collection/training controller is not yet complete. None of the storage
-commands starts training, collection, or confirmatory evaluation.
+is `configs/stage2_storage.json`; the storage plan is approved, while the final
+production review remains separate. The Stage 2 controller connects the native workers
+and verified archival hooks. None of the storage commands starts training, collection,
+or confirmatory evaluation.
 
 `scripts/stage2.py` reuses the pinned interpreter, official native sources, and OSMesa
 settings while keeping new state under `artifacts/stage2-storage` and `audit/stage2`.
@@ -164,8 +165,71 @@ A NAS failure leaves the newest local recovery state; a different job cannot byp
 pending recovery. Completed milestone evidence is bundled losslessly to reduce NAS
 small-file traffic. Analysis JSON stays local. Raw files are evicted only after the
 milestone and its consumers are complete; `staged_milestone()` restores them on demand.
-The production controller must use these worker/checkpoint hooks when preparation resumes.
+The production controller uses these worker/checkpoint hooks for every admitted job.
 
 The measured storage report and current review gate are in `audit/stage2/STORAGE_REPORT.md`
-and `audit/stage2/storage_gate.json`. A storage dry run verifies the unchanged workload,
-not authorization to execute it.
+and `audit/stage2/storage_gate.json`. Current full-campaign readiness is recorded in
+`audit/stage2/READINESS_REPORT.md`. A dry run is not authorization to execute production.
+
+
+## Stage 2 execution and review
+
+`research/STAGE2_PROTOCOL.md` and `research/STAGE2_ANALYSIS_PLAN.md` implement the
+v5.6 commitments separately from Stage 1. `configs/stage2_locked.json`, the committed
+run manifest, frozen input mirrors, and `STAGE2_RESEARCH_LOCK.json` bind all seeds,
+inputs, code, profiles and common asset digests. Run `prepare` to reconstruct local
+input manifests, and `freeze` only after completing the documented validation. The
+controller rechecks the lock and dependency outputs at milestone boundaries.
+
+Preparation commands (these do not authorize production):
+
+```bash
+python3 scripts/stage2.py prepare
+python3 scripts/stage2.py dry-run
+python3 scripts/stage2.py validate
+python3 scripts/stage2.py status
+```
+
+Completed engineering profiles are preserved and not silently repeated. The bounded
+validation entrypoints are `engineering-collect`, `profile-hardware`, `profile-rollout-io`,
+`validate-cameras` and `validate-optimized-rollout`; their existing evidence is in
+`audit/stage2`. The reviewed pre-update CUDA recovery flag preserves its failed record.
+No production corpus or confirmatory trained policy is created by those commands.
+
+The exact production command, with the reviewed lock digest and measured resource
+ceilings, is in `audit/stage2/READINESS_REPORT.md`. `launch` requires that explicit final
+review confirmation. The runtime authorization is stored separately from the frozen
+configuration. After authorization, resume without repeating approval:
+
+```bash
+sg labuser -c 'python3 scripts/stage2.py resume --artifacts artifacts/stage2-v1 --max-wall-hours 600 --max-accelerator-hours 600'
+python3 scripts/stage2.py status --artifacts artifacts/stage2-v1
+```
+
+`milestone JOB_ID` accepts the same resource flags and requires completed dependencies
+and existing production authorization. Graceful SIGINT/SIGTERM requests stop at a safe
+boundary. Resume verifies recovery state and never repeats a valid evaluation failure.
+A technical evaluation case has one identical retry, with its fault history retained.
+Resource accounting includes full GPU-worker reservations, model construction and
+archival; wall accounting includes CPU milestones. Abrupt process death conservatively
+charges the unclosed reservation gap. Native admission needs 12 GiB available host
+memory; the live monitor keeps a 2 GiB memory reserve and the approved SSD reserve.
+
+Camera sensors retain native sampling/filter/delay clocks. Only RGB renders for unused
+intermediate actions and warmup observations are skipped; the policy still receives
+exact native frames at every four-action boundary. All-task byte-identical RGB and
+trajectory parity plus a native optimized rollout validate this change. No rollout
+horizon, action, noise, precision or outcome definition changes.
+
+`make_diagnostic` / `run_diagnostic` in `stage2/diagnostics.py` prepare separately reviewed
+optional calibrated-nominal and dose cases. They reuse the ordinary trainers, transfer,
+evaluation, storage and resume paths. They require their own manifest confirmation and
+prior production authorization, and never enter the primary DAG or primary result glob.
+Calibrated labels use the shared primary action targets and TRAIN-only SO(3) correction.
+
+`package_evidence` verifies every bundle member, archives to the NAS, and recovers
+interruption after registration/eviction. It captures scientifically complete results
+while the controller finalizes packaging status. The immutable NAS registry and bundle
+manifest reference large datasets, weights, optimizer states and simulation evidence.
+Shared backup assets keep their original SSD copies; resolution prefers the verified
+SSD source and stages the archive only when the local source is absent.

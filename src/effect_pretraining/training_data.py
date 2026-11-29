@@ -64,7 +64,8 @@ class DemonstrationSampler:
             windows = [
                 (item["trajectory_id"], offset)
                 for item in record["selected_trajectories"]
-                if item["split"] == split and (budget is None or budget in item.get("budgets", []))
+                if item["split"] == split
+                and (split != "train" or budget is None or budget in item.get("budgets", []))
                 for offset in range(item["complete_window_count"])
             ]
             if not windows:

@@ -160,6 +160,18 @@ def analyze(rows: list[dict], config: Stage2Config) -> dict:
         "secondary": secondary,
         "persistence": persistence,
         "task_rates": task_rates,
+        "policy_rates": [
+            {
+                "regime": r,
+                "seed": s,
+                "budget": b,
+                "checkpoint": c,
+                "task_balanced_success": score(r, s, b, c),
+            }
+            for r, s, b, c in itertools.product(
+                ("P", "K", "D", "S", "E"), config.seeds, (10, 40), ("early", "final")
+            )
+        ],
         "sensitivity_excluding_collection_task_5": sensitivity,
         "secondary_inference": "descriptive only; no secondary inferential claims",
         "records": len(rows),
@@ -168,17 +180,28 @@ def analyze(rows: list[dict], config: Stage2Config) -> dict:
     }
 
 
-def write_results(rows: list[dict], config: Stage2Config, output: Path) -> dict:
+def write_results(rows: list[dict], config: Stage2Config, output: Path, *, synthetic=False) -> dict:
     import csv
 
     import matplotlib.pyplot as plt
 
     result = analyze(rows, config)
+    result["synthetic_data"] = synthetic
     output.mkdir(parents=True, exist_ok=True)
     atomic_json(output / "analysis.json", result)
     for filename, records in (
         ("task_rates.csv", result["task_rates"]),
         ("primary.csv", [{"contrast": k, **v} for k, v in result["primary"].items()]),
+        ("policy_rates.csv", result["policy_rates"]),
+        ("secondary.csv", result["secondary"]),
+        ("persistence.csv", result["persistence"]),
+        (
+            "sensitivity.csv",
+            [
+                {"contrast": k, "paired_differences": v}
+                for k, v in result["sensitivity_excluding_collection_task_5"].items()
+            ],
+        ),
     ):
         with (output / filename).open("w", newline="") as stream:
             writer = csv.DictWriter(stream, fieldnames=list(records[0]))
@@ -199,6 +222,8 @@ def write_results(rows: list[dict], config: Stage2Config, output: Path) -> dict:
     ax.set_yticks([0, 1], ["C1: K − P", "C2: D − K"])
     ax.set_xlabel("Task-balanced success difference (percentage points)")
     ax.set_title("Final, 10 demonstrations; 97.5% paired Student intervals; six seeds")
+    if synthetic:
+        fig.suptitle("SYNTHETIC VALIDATION — no experimental results")
     fig.savefig(output / "primary.png", dpi=180)
     fig.savefig(output / "primary.pdf")
     plt.close(fig)

@@ -1,0 +1,10 @@
+{
+  "success": null,
+  "actions": 8,
+  "outcomes_scored": false,
+  "replans": 2,
+  "mean_generation_seconds": 0.4544352553784847,
+  "status": "passed",
+  "production_rollouts": 0,
+  "source_checkpoint_sha256": "84b6d27fd1cc72109e436e3cc578424fa49463b617fa56fb372a9c535eaf6593"
+}

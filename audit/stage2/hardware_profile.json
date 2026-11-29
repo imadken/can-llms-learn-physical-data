@@ -1,0 +1,706 @@
+{
+  "status": "passed",
+  "production_experiments": 0,
+  "completed_native_updates": 75,
+  "engineering_seed": 99001,
+  "paths": {
+    "numerical": {
+      "warmup_updates": 5,
+      "measured_updates": 20,
+      "mean_update_seconds": 0.40958247624803334,
+      "peak_allocated_bytes": 3068695040,
+      "peak_reserved_bytes": 3305111552,
+      "updates": [
+        {
+          "update": 1,
+          "seconds": 1.1991742313839495,
+          "phase": "warmup",
+          "loss": 2.085208624601364
+        },
+        {
+          "update": 2,
+          "seconds": 0.417444109916687,
+          "phase": "warmup",
+          "loss": 1.9067681580781937
+        },
+        {
+          "update": 3,
+          "seconds": 0.4103458388708532,
+          "phase": "warmup",
+          "loss": 2.0680301189422607
+        },
+        {
+          "update": 4,
+          "seconds": 0.4092272100970149,
+          "phase": "warmup",
+          "loss": 2.0883454978466034
+        },
+        {
+          "update": 5,
+          "seconds": 0.4062709091231227,
+          "phase": "warmup",
+          "loss": 2.084259942173958
+        },
+        {
+          "update": 6,
+          "seconds": 0.41114316834136844,
+          "phase": "measured",
+          "loss": 1.5934937745332718
+        },
+        {
+          "update": 7,
+          "seconds": 0.4073410239070654,
+          "phase": "measured",
+          "loss": 1.9559265822172165
+        },
+        {
+          "update": 8,
+          "seconds": 0.40824222611263394,
+          "phase": "measured",
+          "loss": 1.5987027883529663
+        },
+        {
+          "update": 9,
+          "seconds": 0.40863749105483294,
+          "phase": "measured",
+          "loss": 1.6003028601408005
+        },
+        {
+          "update": 10,
+          "seconds": 0.41116146836429834,
+          "phase": "measured",
+          "loss": 1.876460462808609
+        },
+        {
+          "update": 11,
+          "seconds": 0.40932157076895237,
+          "phase": "measured",
+          "loss": 1.8327393978834152
+        },
+        {
+          "update": 12,
+          "seconds": 0.40886790631338954,
+          "phase": "measured",
+          "loss": 2.105812221765518
+        },
+        {
+          "update": 13,
+          "seconds": 0.40690819872543216,
+          "phase": "measured",
+          "loss": 1.865313082933426
+        },
+        {
+          "update": 14,
+          "seconds": 0.40904435189440846,
+          "phase": "measured",
+          "loss": 1.4877507761120796
+        },
+        {
+          "update": 15,
+          "seconds": 0.41038378002122045,
+          "phase": "measured",
+          "loss": 1.3863181918859482
+        },
+        {
+          "update": 16,
+          "seconds": 0.40838815504685044,
+          "phase": "measured",
+          "loss": 1.780727818608284
+        },
+        {
+          "update": 17,
+          "seconds": 0.4064081138931215,
+          "phase": "measured",
+          "loss": 1.6084101349115372
+        },
+        {
+          "update": 18,
+          "seconds": 0.4105147528462112,
+          "phase": "measured",
+          "loss": 1.62898787856102
+        },
+        {
+          "update": 19,
+          "seconds": 0.4089922681450844,
+          "phase": "measured",
+          "loss": 1.2871035635471344
+        },
+        {
+          "update": 20,
+          "seconds": 0.40959559520706534,
+          "phase": "measured",
+          "loss": 0.8635643199086189
+        },
+        {
+          "update": 21,
+          "seconds": 0.40759065886959434,
+          "phase": "measured",
+          "loss": 0.9800468236207962
+        },
+        {
+          "update": 22,
+          "seconds": 0.4136907779611647,
+          "phase": "measured",
+          "loss": 1.0519744530320168
+        },
+        {
+          "update": 23,
+          "seconds": 0.4115627040155232,
+          "phase": "measured",
+          "loss": 1.0020388662815094
+        },
+        {
+          "update": 24,
+          "seconds": 0.41312707867473364,
+          "phase": "measured",
+          "loss": 0.8162773177027702
+        },
+        {
+          "update": 25,
+          "seconds": 0.41072823479771614,
+          "phase": "measured",
+          "loss": 0.8566227033734322
+        }
+      ]
+    },
+    "task-10": {
+      "warmup_updates": 5,
+      "measured_updates": 20,
+      "mean_update_seconds": 1.0313290080055595,
+      "peak_allocated_bytes": 4195219968,
+      "peak_reserved_bytes": 4301258752,
+      "updates": [
+        {
+          "update": 1,
+          "seconds": 1.3284291280433536,
+          "phase": "warmup",
+          "loss": 1.2887937128543854
+        },
+        {
+          "update": 2,
+          "seconds": 1.0591546753421426,
+          "phase": "warmup",
+          "loss": 1.411153495311737
+        },
+        {
+          "update": 3,
+          "seconds": 1.040701739024371,
+          "phase": "warmup",
+          "loss": 1.2785622775554657
+        },
+        {
+          "update": 4,
+          "seconds": 1.0258288318291306,
+          "phase": "warmup",
+          "loss": 1.6143493801355362
+        },
+        {
+          "update": 5,
+          "seconds": 1.0225008949637413,
+          "phase": "warmup",
+          "loss": 1.4524790346622467
+        },
+        {
+          "update": 6,
+          "seconds": 1.02571666194126,
+          "phase": "measured",
+          "loss": 1.066879153251648
+        },
+        {
+          "update": 7,
+          "seconds": 1.0193453207612038,
+          "phase": "measured",
+          "loss": 1.6427775025367737
+        },
+        {
+          "update": 8,
+          "seconds": 1.0225252960808575,
+          "phase": "measured",
+          "loss": 1.205373927950859
+        },
+        {
+          "update": 9,
+          "seconds": 1.0185481561347842,
+          "phase": "measured",
+          "loss": 1.345171496272087
+        },
+        {
+          "update": 10,
+          "seconds": 1.0187628883868456,
+          "phase": "measured",
+          "loss": 1.0090472400188446
+        },
+        {
+          "update": 11,
+          "seconds": 1.2441223738715053,
+          "phase": "measured",
+          "loss": 1.022460237145424
+        },
+        {
+          "update": 12,
+          "seconds": 1.091140206437558,
+          "phase": "measured",
+          "loss": 1.2535625994205475
+        },
+        {
+          "update": 13,
+          "seconds": 1.0131441950798035,
+          "phase": "measured",
+          "loss": 1.1293367147445679
+        },
+        {
+          "update": 14,
+          "seconds": 1.016096600331366,
+          "phase": "measured",
+          "loss": 1.2301181852817535
+        },
+        {
+          "update": 15,
+          "seconds": 1.0165428528562188,
+          "phase": "measured",
+          "loss": 0.9926764667034149
+        },
+        {
+          "update": 16,
+          "seconds": 1.0176043882966042,
+          "phase": "measured",
+          "loss": 0.9594847112894058
+        },
+        {
+          "update": 17,
+          "seconds": 1.0137542570009828,
+          "phase": "measured",
+          "loss": 1.6586966961622238
+        },
+        {
+          "update": 18,
+          "seconds": 1.0130126806907356,
+          "phase": "measured",
+          "loss": 1.3744839131832123
+        },
+        {
+          "update": 19,
+          "seconds": 1.0128385480493307,
+          "phase": "measured",
+          "loss": 1.0667776465415955
+        },
+        {
+          "update": 20,
+          "seconds": 1.0192581820301712,
+          "phase": "measured",
+          "loss": 0.647185854613781
+        },
+        {
+          "update": 21,
+          "seconds": 1.0057656024582684,
+          "phase": "measured",
+          "loss": 0.8191962093114853
+        },
+        {
+          "update": 22,
+          "seconds": 1.0110549749806523,
+          "phase": "measured",
+          "loss": 0.8273531496524811
+        },
+        {
+          "update": 23,
+          "seconds": 1.0155204888433218,
+          "phase": "measured",
+          "loss": 0.6987058520317078
+        },
+        {
+          "update": 24,
+          "seconds": 1.0132410838268697,
+          "phase": "measured",
+          "loss": 0.6568742990493774
+        },
+        {
+          "update": 25,
+          "seconds": 1.0185854020528495,
+          "phase": "measured",
+          "loss": 1.0506597608327866
+        }
+      ],
+      "generation_seconds": 0.11430222215130925,
+      "conditioning_removed": true
+    },
+    "task-40": {
+      "warmup_updates": 5,
+      "measured_updates": 20,
+      "mean_update_seconds": 1.0474736512871459,
+      "peak_allocated_bytes": 4196025344,
+      "peak_reserved_bytes": 4301258752,
+      "updates": [
+        {
+          "update": 1,
+          "seconds": 1.30400118092075,
+          "phase": "warmup",
+          "loss": 1.3149906694889069
+        },
+        {
+          "update": 2,
+          "seconds": 1.0938392709940672,
+          "phase": "warmup",
+          "loss": 1.5334696471691132
+        },
+        {
+          "update": 3,
+          "seconds": 1.0530147710815072,
+          "phase": "warmup",
+          "loss": 1.2906573414802551
+        },
+        {
+          "update": 4,
+          "seconds": 1.069895297754556,
+          "phase": "warmup",
+          "loss": 1.5210158675909042
+        },
+        {
+          "update": 5,
+          "seconds": 1.054865326732397,
+          "phase": "warmup",
+          "loss": 1.4305056035518646
+        },
+        {
+          "update": 6,
+          "seconds": 1.0505168461240828,
+          "phase": "measured",
+          "loss": 1.0890066921710968
+        },
+        {
+          "update": 7,
+          "seconds": 1.0489740357734263,
+          "phase": "measured",
+          "loss": 1.6358690857887268
+        },
+        {
+          "update": 8,
+          "seconds": 1.06737359194085,
+          "phase": "measured",
+          "loss": 1.2052499800920486
+        },
+        {
+          "update": 9,
+          "seconds": 1.0571050122380257,
+          "phase": "measured",
+          "loss": 1.4099351614713669
+        },
+        {
+          "update": 10,
+          "seconds": 1.0314973122440279,
+          "phase": "measured",
+          "loss": 1.0215469002723694
+        },
+        {
+          "update": 11,
+          "seconds": 1.02183348685503,
+          "phase": "measured",
+          "loss": 1.08907750248909
+        },
+        {
+          "update": 12,
+          "seconds": 1.044121182989329,
+          "phase": "measured",
+          "loss": 1.2116483598947525
+        },
+        {
+          "update": 13,
+          "seconds": 1.025002112146467,
+          "phase": "measured",
+          "loss": 1.011833369731903
+        },
+        {
+          "update": 14,
+          "seconds": 1.190984841901809,
+          "phase": "measured",
+          "loss": 1.2559701651334763
+        },
+        {
+          "update": 15,
+          "seconds": 1.0990774021483958,
+          "phase": "measured",
+          "loss": 0.8553721159696579
+        },
+        {
+          "update": 16,
+          "seconds": 1.0521218623034656,
+          "phase": "measured",
+          "loss": 0.9830560684204102
+        },
+        {
+          "update": 17,
+          "seconds": 1.0284098968841136,
+          "phase": "measured",
+          "loss": 1.744979053735733
+        },
+        {
+          "update": 18,
+          "seconds": 1.031721230596304,
+          "phase": "measured",
+          "loss": 1.2753036469221115
+        },
+        {
+          "update": 19,
+          "seconds": 1.0340108978562057,
+          "phase": "measured",
+          "loss": 1.2679772675037384
+        },
+        {
+          "update": 20,
+          "seconds": 1.0285299490205944,
+          "phase": "measured",
+          "loss": 0.654349647462368
+        },
+        {
+          "update": 21,
+          "seconds": 1.0166975730098784,
+          "phase": "measured",
+          "loss": 0.8272514790296555
+        },
+        {
+          "update": 22,
+          "seconds": 1.0193991288542747,
+          "phase": "measured",
+          "loss": 0.8139942586421967
+        },
+        {
+          "update": 23,
+          "seconds": 1.0275337737984955,
+          "phase": "measured",
+          "loss": 0.6417243778705597
+        },
+        {
+          "update": 24,
+          "seconds": 1.0485462490469217,
+          "phase": "measured",
+          "loss": 0.6660461127758026
+        },
+        {
+          "update": 25,
+          "seconds": 1.0260166400112212,
+          "phase": "measured",
+          "loss": 1.071176528930664
+        }
+      ],
+      "generation_seconds": 0.11667678505182266,
+      "conditioning_removed": true
+    }
+  },
+  "native_validation": {
+    "masked_goal_invariance": true,
+    "numerical_resume": {
+      "exact_parameters_after_next_update": true,
+      "exact_optimizer_after_next_update": true,
+      "update": 26,
+      "archives": [
+        {
+          "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/profiling/numerical/resume.pt",
+          "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/40/40aa72bb3e561dc78ac70e3f5efb0887ab5ff8d6b4603544cddbdf68f18a4d61",
+          "sha256": "40aa72bb3e561dc78ac70e3f5efb0887ab5ff8d6b4603544cddbdf68f18a4d61",
+          "stored_sha256": "40aa72bb3e561dc78ac70e3f5efb0887ab5ff8d6b4603544cddbdf68f18a4d61",
+          "bytes": 1198470499,
+          "stored_bytes": 1198470499,
+          "codec": "none",
+          "mount": {
+            "mount_point": "/mnt/Sirius",
+            "source": "//10.12.20.200/Sirius",
+            "filesystem": "cifs"
+          }
+        },
+        {
+          "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/profiling/numerical/scientific.pt",
+          "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/89/89ea6d80ef95c55da84c711b724110daf9c995211b23ad9d1b24257e41437f5d",
+          "sha256": "89ea6d80ef95c55da84c711b724110daf9c995211b23ad9d1b24257e41437f5d",
+          "stored_sha256": "89ea6d80ef95c55da84c711b724110daf9c995211b23ad9d1b24257e41437f5d",
+          "bytes": 399481929,
+          "stored_bytes": 399481929,
+          "codec": "none",
+          "mount": {
+            "mount_point": "/mnt/Sirius",
+            "source": "//10.12.20.200/Sirius",
+            "filesystem": "cifs"
+          }
+        }
+      ]
+    },
+    "deployed_rollout": {
+      "success": null,
+      "actions": 8,
+      "outcomes_scored": false,
+      "replans": 2,
+      "mean_generation_seconds": 0.10987274791114032
+    },
+    "multimodal_resume": {
+      "exact_parameters_after_next_update": true,
+      "exact_optimizer_after_next_update": true,
+      "update": 26,
+      "archives": [
+        {
+          "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/profiling/task-10/resume.pt",
+          "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/69/692b619c497b4ea3dc981841538cc68075e50905e028b85d51650dccd448ffff",
+          "sha256": "692b619c497b4ea3dc981841538cc68075e50905e028b85d51650dccd448ffff",
+          "stored_sha256": "692b619c497b4ea3dc981841538cc68075e50905e028b85d51650dccd448ffff",
+          "bytes": 1198769763,
+          "stored_bytes": 1198769763,
+          "codec": "none",
+          "mount": {
+            "mount_point": "/mnt/Sirius",
+            "source": "//10.12.20.200/Sirius",
+            "filesystem": "cifs"
+          }
+        },
+        {
+          "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/profiling/task-10/scientific.pt",
+          "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/84/84b6d27fd1cc72109e436e3cc578424fa49463b617fa56fb372a9c535eaf6593",
+          "sha256": "84b6d27fd1cc72109e436e3cc578424fa49463b617fa56fb372a9c535eaf6593",
+          "stored_sha256": "84b6d27fd1cc72109e436e3cc578424fa49463b617fa56fb372a9c535eaf6593",
+          "bytes": 399581641,
+          "stored_bytes": 399581641,
+          "codec": "none",
+          "mount": {
+            "mount_point": "/mnt/Sirius",
+            "source": "//10.12.20.200/Sirius",
+            "filesystem": "cifs"
+          }
+        }
+      ]
+    },
+    "acquisition": {
+      "scores": {
+        "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage2-engineering-v2/acquisition/engineering-acquisition-K-u25/scores.json",
+        "sha256": "b325f23c5ad51a311adbf84b05aae8225e3a4b0301a680728ed936ae19999b22",
+        "bytes": 24720
+      },
+      "checkpoint_sha256": "89ea6d80ef95c55da84c711b724110daf9c995211b23ad9d1b24257e41437f5d"
+    }
+  },
+  "fixed_effective_batches": [
+    128,
+    32
+  ],
+  "compute_definition": "Synchronized update seconds including data sampling; excludes model/checkpoint construction and acquisition",
+  "gpu": "NVIDIA GB10",
+  "numerical_generation_seconds": 0.08492851397022605,
+  "native_reset_validation": [
+    {
+      "task_id": 0,
+      "initial_state_index": 0,
+      "seconds": 3.8058150950819254,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 1,
+      "initial_state_index": 0,
+      "seconds": 3.7553988778963685,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 2,
+      "initial_state_index": 0,
+      "seconds": 3.7802207050845027,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 3,
+      "initial_state_index": 0,
+      "seconds": 3.7851045853458345,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 4,
+      "initial_state_index": 0,
+      "seconds": 3.782381725963205,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 5,
+      "initial_state_index": 0,
+      "seconds": 3.6675047213211656,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 6,
+      "initial_state_index": 0,
+      "seconds": 3.8368640020489693,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 7,
+      "initial_state_index": 0,
+      "seconds": 3.738387254998088,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 8,
+      "initial_state_index": 0,
+      "seconds": 3.7540898569859564,
+      "outcomes_scored": false
+    },
+    {
+      "task_id": 9,
+      "initial_state_index": 0,
+      "seconds": 3.723940746858716,
+      "outcomes_scored": false
+    }
+  ],
+  "projection": {
+    "training_seconds": 685079.4030391271,
+    "collection_seconds": 1350.2901139727328,
+    "maximum_horizon_evaluation_seconds": 903857.7322983183,
+    "acquisition_seconds": 329.5057883155346,
+    "provisional_E_allocation": {
+      "10": {
+        "numerical_fit_seconds": 2047.9123812401667,
+        "task_update_seconds": 1.0313290080055595,
+        "rounding": "floor(ratio + 0.5)",
+        "extra_updates": 1986,
+        "total_updates": 11986,
+        "warmup_updates": 1198,
+        "predicted_matching_discrepancy_seconds": 0.3070286588745148
+      },
+      "40": {
+        "numerical_fit_seconds": 2047.9123812401667,
+        "task_update_seconds": 1.0474736512871459,
+        "rounding": "floor(ratio + 0.5)",
+        "extra_updates": 1955,
+        "total_updates": 11955,
+        "warmup_updates": 1195,
+        "predicted_matching_discrepancy_seconds": -0.1013929737964645
+      }
+    },
+    "allocation_freezes_from_actual_5000_update_fit": true,
+    "control_step_seconds": 0.1526459972645777,
+    "total_seconds_with_25_percent_contingency": 2010771.164049667,
+    "warning": "Planning extrapolation; camera-enabled timing, full-horizon rollouts, five-hour checkpoint/NAS allowance and 25% contingency. Actual duration depends on workload and stopping times.",
+    "numerical_control_step_seconds": 0.006664451651740819,
+    "camera_control_step_seconds": 0.1526459972645777,
+    "checkpoint_archive_allowance_seconds": 18000,
+    "rollout_horizon_scenarios": [
+      {
+        "actions_per_episode": 100,
+        "evaluation_seconds": 393370.6468152814
+      },
+      {
+        "actions_per_episode": 200,
+        "evaluation_seconds": 648614.1895568
+      },
+      {
+        "actions_per_episode": 300,
+        "evaluation_seconds": 903857.7322983183
+      }
+    ],
+    "unoptimized_maximum_horizon_evaluation_seconds": 2101731.194171123,
+    "optimized_camera_control_step_seconds": 0.041731787831910575
+  },
+  "wall_seconds": 293.511477435939,
+  "rollout_io_profile": {
+    "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/rollout_io_profile.json",
+    "sha256": "e29b90d141def8a60038b5c5d876d8432d7cad699d5257d6ec74cdd4e91be3f6",
+    "bytes": 8454
+  },
+  "camera_equivalence": {
+    "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/audit/stage2/camera_equivalence.json",
+    "sha256": "42f0963c5ddf004c9b9d57305cd598ddb3c6537e9da872441adc64bd84dbdf50",
+    "bytes": 17883
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "status": "complete",
+  "files": [
+    {
+      "name": "base_model",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla/model.safetensors",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/7c/7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+        "sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+        "stored_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+        "bytes": 906712520,
+        "stored_bytes": 906712520,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_chat_template.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/chat_template.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/b5/b585e3598909a5687f9f9d738d35223724dedef256b9b274e1cbfb32b13c74bf",
+        "sha256": "b585e3598909a5687f9f9d738d35223724dedef256b9b274e1cbfb32b13c74bf",
+        "stored_sha256": "b585e3598909a5687f9f9d738d35223724dedef256b9b274e1cbfb32b13c74bf",
+        "bytes": 430,
+        "stored_bytes": 430,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_added_tokens.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/added_tokens.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/74/74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+        "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+        "stored_sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+        "bytes": 4739,
+        "stored_bytes": 4739,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_processor_config.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/processor_config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/f3/f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+        "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+        "stored_sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+        "bytes": 67,
+        "stored_bytes": 67,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_generation_config.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/generation_config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/34/34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+        "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+        "stored_sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+        "bytes": 136,
+        "stored_bytes": 136,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_config.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/ea/ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+        "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+        "stored_sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+        "bytes": 3767,
+        "stored_bytes": 3767,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_tokenizer.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/tokenizer.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/5e/5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+        "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+        "stored_sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+        "bytes": 3548256,
+        "stored_bytes": 3548256,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_preprocessor_config.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/preprocessor_config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/14/149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+        "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+        "stored_sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+        "bytes": 599,
+        "stored_bytes": 599,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_tokenizer_config.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/tokenizer_config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/dd/dd9ce2ab89a3dd881bd9378f1a79b943a064b9275a7e1706d5b7b47b68977913",
+        "sha256": "dd9ce2ab89a3dd881bd9378f1a79b943a064b9275a7e1706d5b7b47b68977913",
+        "stored_sha256": "dd9ce2ab89a3dd881bd9378f1a79b943a064b9275a7e1706d5b7b47b68977913",
+        "bytes": 28626,
+        "stored_bytes": 28626,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_vocab.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/vocab.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/82/82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "stored_sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+        "bytes": 800662,
+        "stored_bytes": 800662,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_special_tokens_map.json",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/special_tokens_map.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/2d/2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+        "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+        "stored_sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+        "bytes": 868,
+        "stored_bytes": 868,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "vlm_merges.txt",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/vlm/merges.txt",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/0b/0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "stored_sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+        "bytes": 466391,
+        "stored_bytes": 466391,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_0",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/open_the_middle_drawer_of_the_cabinet_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/20/20252c7cf98cd7437061f7f200ae7b6cb6219fabbd53b4536dfaa8abda6ab737",
+        "sha256": "20252c7cf98cd7437061f7f200ae7b6cb6219fabbd53b4536dfaa8abda6ab737",
+        "stored_sha256": "20252c7cf98cd7437061f7f200ae7b6cb6219fabbd53b4536dfaa8abda6ab737",
+        "bytes": 702223367,
+        "stored_bytes": 702223367,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_1",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_the_stove_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/ff/ff77d3bf0f89a147d423840ecbd842cd63c3c55aeead91f88dbc0917be473e99",
+        "sha256": "ff77d3bf0f89a147d423840ecbd842cd63c3c55aeead91f88dbc0917be473e99",
+        "stored_sha256": "ff77d3bf0f89a147d423840ecbd842cd63c3c55aeead91f88dbc0917be473e99",
+        "bytes": 509123820,
+        "stored_bytes": 509123820,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_2",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_wine_bottle_on_top_of_the_cabinet_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/7d/7dc087a7596d5cbbe394f681b21a0be434438b0dca73ac430c293fe4c818404a",
+        "sha256": "7dc087a7596d5cbbe394f681b21a0be434438b0dca73ac430c293fe4c818404a",
+        "stored_sha256": "7dc087a7596d5cbbe394f681b21a0be434438b0dca73ac430c293fe4c818404a",
+        "bytes": 540179470,
+        "stored_bytes": 540179470,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_3",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/open_the_top_drawer_and_put_the_bowl_inside_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/1b/1b50d99a053a7e4547c9ae9ccd2e3cd762543d27be78f240f13440d7ae487ae8",
+        "sha256": "1b50d99a053a7e4547c9ae9ccd2e3cd762543d27be78f240f13440d7ae487ae8",
+        "stored_sha256": "1b50d99a053a7e4547c9ae9ccd2e3cd762543d27be78f240f13440d7ae487ae8",
+        "bytes": 1017886342,
+        "stored_bytes": 1017886342,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_4",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_top_of_the_cabinet_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/e1/e14c84ebc820a13ef9a92ca82a7f04bb299f0ee96dfe9cc907bab71aeb2683b2",
+        "sha256": "e14c84ebc820a13ef9a92ca82a7f04bb299f0ee96dfe9cc907bab71aeb2683b2",
+        "stored_sha256": "e14c84ebc820a13ef9a92ca82a7f04bb299f0ee96dfe9cc907bab71aeb2683b2",
+        "bytes": 510414285,
+        "stored_bytes": 510414285,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_5",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/push_the_plate_to_the_front_of_the_stove_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/36/36b4e1bced49d2f4ff6b2fce6b1596a63978e14199e2513cd0df71e127bf47a6",
+        "sha256": "36b4e1bced49d2f4ff6b2fce6b1596a63978e14199e2513cd0df71e127bf47a6",
+        "stored_sha256": "36b4e1bced49d2f4ff6b2fce6b1596a63978e14199e2513cd0df71e127bf47a6",
+        "bytes": 762855139,
+        "stored_bytes": 762855139,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_6",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_cream_cheese_in_the_bowl_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/ee/ee58a7d72c143a71bf1448674e70940ac7781c1d1bb10a1b0c7a5c69b26abbef",
+        "sha256": "ee58a7d72c143a71bf1448674e70940ac7781c1d1bb10a1b0c7a5c69b26abbef",
+        "stored_sha256": "ee58a7d72c143a71bf1448674e70940ac7781c1d1bb10a1b0c7a5c69b26abbef",
+        "bytes": 535715512,
+        "stored_bytes": 535715512,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_7",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/turn_on_the_stove_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/38/387fc10747696b80dea6ed8d7f2beaa162bf92ae11750b241073cbd33aac73d5",
+        "sha256": "387fc10747696b80dea6ed8d7f2beaa162bf92ae11750b241073cbd33aac73d5",
+        "stored_sha256": "387fc10747696b80dea6ed8d7f2beaa162bf92ae11750b241073cbd33aac73d5",
+        "bytes": 447509922,
+        "stored_bytes": 447509922,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_8",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_bowl_on_the_plate_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/e6/e69528b0cf10dfc59b20698e12ec2affc03f3887309034d3eb74cac3ec929406",
+        "sha256": "e69528b0cf10dfc59b20698e12ec2affc03f3887309034d3eb74cac3ec929406",
+        "stored_sha256": "e69528b0cf10dfc59b20698e12ec2affc03f3887309034d3eb74cac3ec929406",
+        "bytes": 468246288,
+        "stored_bytes": 468246288,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "demonstrations_task_9",
+      "archive": {
+        "original_path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_wine_bottle_on_the_rack_demo.hdf5",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/f9/f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
+        "sha256": "f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
+        "stored_sha256": "f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
+        "bytes": 878958730,
+        "stored_bytes": 878958730,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    },
+    {
+      "name": "base_config",
+      "archive": {
+        "original_path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla/config.json",
+        "archive_path": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data/objects/65/650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+        "sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+        "stored_sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+        "bytes": 2299,
+        "stored_bytes": 2299,
+        "codec": "none",
+        "mount": {
+          "mount_point": "/mnt/Sirius",
+          "source": "//10.12.20.200/Sirius",
+          "filesystem": "cifs"
+        }
+      },
+      "active_ssd_copy_retained": true
+    }
+  ],
+  "originals_removed": 0,
+  "logical_bytes": 7284682235
+}

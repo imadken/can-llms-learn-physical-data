@@ -108,5 +108,10 @@
     "path": "/home/imad/Desktop/repos/can-llms-learn-physical-data/artifacts/stage1-v2-20261121/demonstrations/put_the_wine_bottle_on_the_rack_demo.hdf5",
     "sha256": "f9092aa70734fc4083e97fc58c3ba25f87c614d18326182ddc7a455f0ab4da2e",
     "bytes": 878958730
+  },
+  "base_config": {
+    "path": "/srv/pgx/users/imad/work/axisguide-rss2027/experiments/axisguide_causal/raw/models/smolvla/config.json",
+    "sha256": "650584b56c104720f7a3c91d1ec6bec9e8de8ac11e60c92ba2fa82d93eda147d",
+    "bytes": 2299
   }
 }

@@ -1,0 +1,20 @@
+{
+  "primary_campaign_changed": false,
+  "production_training_authorized": false,
+  "calibrated_nominal": {
+    "regime": "C",
+    "fit_source": "TRAIN numerical episodes only; fixed ridge 1.0",
+    "heldout": "development and evaluation reported separately, no tuning",
+    "same_action_targets": true
+  },
+  "dose": {
+    "updates": [
+      1000,
+      2500,
+      5000
+    ],
+    "acquisition": "same immutable bank at each dose",
+    "optional_transfer": "fit_job(..., transfer_update=dose), same ordinary trainer and schedule"
+  },
+  "execution": "Separate explicit diagnostic manifest/authorization required; absent from primary DAG"
+}

@@ -88,7 +88,10 @@ def campaign_jobs(config: Stage2Config) -> list[Job]:
                 )
             )
             evaluations.append(key)
-    jobs.append(Job(job_id="analysis", kind="analysis", dependencies=tuple(evaluations)))
+    acquisitions = tuple(job.job_id for job in jobs if job.kind == "acquisition")
+    jobs.append(
+        Job(job_id="analysis", kind="analysis", dependencies=tuple(evaluations) + acquisitions)
+    )
     jobs.append(Job(job_id="evidence", kind="package", dependencies=("analysis",)))
     return jobs
 

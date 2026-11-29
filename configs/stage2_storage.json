@@ -18,5 +18,7 @@
   "archive_root": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data",
   "local_state_root": "artifacts/stage2-storage",
   "production_reviewed": false,
-  "shared_assets_manifest": "audit/stage2/shared_assets.json"
+  "shared_assets_manifest": "audit/stage2/shared_assets.json",
+  "storage_plan_reviewed": true,
+  "storage_approval_date": "2026-11-29"
 }

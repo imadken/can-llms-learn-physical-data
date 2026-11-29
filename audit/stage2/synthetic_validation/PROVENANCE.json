@@ -1,0 +1,8 @@
+{
+  "synthetic_data": true,
+  "production_results": false,
+  "input_generator": "tests/test_stage2_campaign.py:synthetic_rows",
+  "records": 36000,
+  "purpose": "Complete-matrix result generation validation only",
+  "review_csv_line_endings": "LF normalized; numeric content unchanged"
+}

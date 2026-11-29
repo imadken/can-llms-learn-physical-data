@@ -97,3 +97,7 @@ class Outcome(BaseModel):
         if (self.status == "valid") != (self.success is not None):
             raise ValueError("Technical faults must never become task failures")
         return self
+
+
+class DiagnosticOutcome(Outcome):
+    regime: Literal["C"]

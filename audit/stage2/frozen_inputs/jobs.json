@@ -1,0 +1,2671 @@
+[
+  {
+    "job_id": "environment",
+    "kind": "environment",
+    "dependencies": [],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "contact-preflight",
+    "kind": "preflight",
+    "dependencies": [
+      "environment"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "protocol-lock",
+    "kind": "lock",
+    "dependencies": [
+      "contact-preflight"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "corpus",
+    "kind": "collection",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "numerical-data",
+    "kind": "preparation",
+    "dependencies": [
+      "corpus"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s11001",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s11001",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s11001",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s12002",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s12002",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s12002",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s13003",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s13003",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s13003",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s14004",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s14004",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s14004",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s15005",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s15005",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s15005",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-P-s16006",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-K-s16006",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "num-D-s16006",
+    "kind": "numerical",
+    "dependencies": [
+      "numerical-data"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "compute-allocation",
+    "kind": "compute",
+    "dependencies": [
+      "num-P-s11001"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s11001",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s11001"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s11001",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s11001"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s11001",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s11001"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s12002",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s12002"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s12002",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s12002"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s12002",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s12002"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s13003",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s13003"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s13003",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s13003"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s13003",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s13003"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s14004",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s14004"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s14004",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s14004"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s14004",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s14004"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s15005",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s15005"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s15005",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s15005"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s15005",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s15005"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-K-s16006",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-K-s16006"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-D-s16006",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-D-s16006"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "acquisition-P-s16006",
+    "kind": "acquisition",
+    "dependencies": [
+      "num-P-s16006"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s11001-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s11001"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s11001-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s11001"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s11001-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s11001"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s11001-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s11001-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s12002-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s12002"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s12002-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s12002"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s12002-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s12002"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s12002-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s12002-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s13003-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s13003"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s13003-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s13003"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s13003-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s13003"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s13003-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s13003-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s14004-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s14004"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s14004-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s14004"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s14004-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s14004"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s14004-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s14004-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s15005-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s15005"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s15005-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s15005"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s15005-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s15005"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s15005-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s15005-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s16006-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s16006"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s16006-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s16006"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s16006-b10",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s16006"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s16006-b10",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s16006-b10",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s11001-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s11001"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s11001-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s11001"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s11001-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s11001"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s11001-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s11001-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s12002-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s12002"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s12002-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s12002"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s12002-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s12002"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s12002-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s12002-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s13003-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s13003"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s13003-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s13003"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s13003-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s13003"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s13003-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s13003-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s14004-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s14004"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s14004-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s14004"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s14004-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s14004"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s14004-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s14004-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s15005-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s15005"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s15005-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s15005"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s15005-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s15005"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s15005-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s15005-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-P-s16006-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-P-s16006"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-K-s16006-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-K-s16006"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-D-s16006-b40",
+    "kind": "task",
+    "dependencies": [
+      "num-D-s16006"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-S-s16006-b40",
+    "kind": "task",
+    "dependencies": [
+      "protocol-lock"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "task-E-s16006-b40",
+    "kind": "task",
+    "dependencies": [
+      "compute-allocation"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": null
+  },
+  {
+    "job_id": "training-complete",
+    "kind": "barrier",
+    "dependencies": [
+      "task-P-s11001-b10",
+      "task-K-s11001-b10",
+      "task-D-s11001-b10",
+      "task-S-s11001-b10",
+      "task-E-s11001-b10",
+      "task-P-s12002-b10",
+      "task-K-s12002-b10",
+      "task-D-s12002-b10",
+      "task-S-s12002-b10",
+      "task-E-s12002-b10",
+      "task-P-s13003-b10",
+      "task-K-s13003-b10",
+      "task-D-s13003-b10",
+      "task-S-s13003-b10",
+      "task-E-s13003-b10",
+      "task-P-s14004-b10",
+      "task-K-s14004-b10",
+      "task-D-s14004-b10",
+      "task-S-s14004-b10",
+      "task-E-s14004-b10",
+      "task-P-s15005-b10",
+      "task-K-s15005-b10",
+      "task-D-s15005-b10",
+      "task-S-s15005-b10",
+      "task-E-s15005-b10",
+      "task-P-s16006-b10",
+      "task-K-s16006-b10",
+      "task-D-s16006-b10",
+      "task-S-s16006-b10",
+      "task-E-s16006-b10",
+      "task-P-s11001-b40",
+      "task-K-s11001-b40",
+      "task-D-s11001-b40",
+      "task-S-s11001-b40",
+      "task-E-s11001-b40",
+      "task-P-s12002-b40",
+      "task-K-s12002-b40",
+      "task-D-s12002-b40",
+      "task-S-s12002-b40",
+      "task-E-s12002-b40",
+      "task-P-s13003-b40",
+      "task-K-s13003-b40",
+      "task-D-s13003-b40",
+      "task-S-s13003-b40",
+      "task-E-s13003-b40",
+      "task-P-s14004-b40",
+      "task-K-s14004-b40",
+      "task-D-s14004-b40",
+      "task-S-s14004-b40",
+      "task-E-s14004-b40",
+      "task-P-s15005-b40",
+      "task-K-s15005-b40",
+      "task-D-s15005-b40",
+      "task-S-s15005-b40",
+      "task-E-s15005-b40",
+      "task-P-s16006-b40",
+      "task-K-s16006-b40",
+      "task-D-s16006-b40",
+      "task-S-s16006-b40",
+      "task-E-s16006-b40"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "eval-task-P-s11001-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s11001-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s11001-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s11001-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s11001-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s11001-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s11001-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s11001-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s11001-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s11001-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s12002-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s12002-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s12002-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s12002-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s12002-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s12002-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s12002-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s12002-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s12002-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s12002-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s13003-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s13003-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s13003-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s13003-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s13003-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s13003-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s13003-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s13003-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s13003-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s13003-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s14004-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s14004-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s14004-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s14004-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s14004-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s14004-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s14004-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s14004-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s14004-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s14004-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s15005-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s15005-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s15005-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s15005-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s15005-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s15005-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s15005-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s15005-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s15005-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s15005-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s16006-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s16006-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s16006-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s16006-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s16006-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s16006-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s16006-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s16006-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s16006-b10-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s16006-b10-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 10,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s11001-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s11001-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s11001-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s11001-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s11001-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s11001-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s11001-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s11001-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s11001-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s11001-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 11001,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s12002-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s12002-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s12002-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s12002-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s12002-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s12002-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s12002-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s12002-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s12002-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s12002-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 12002,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s13003-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s13003-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s13003-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s13003-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s13003-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s13003-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s13003-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s13003-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s13003-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s13003-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 13003,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s14004-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s14004-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s14004-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s14004-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s14004-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s14004-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s14004-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s14004-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s14004-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s14004-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 14004,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s15005-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s15005-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s15005-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s15005-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s15005-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s15005-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s15005-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s15005-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s15005-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s15005-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 15005,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-P-s16006-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-P-s16006-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "P",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-K-s16006-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-K-s16006-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "K",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-D-s16006-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-D-s16006-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "D",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-S-s16006-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-S-s16006-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "S",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "eval-task-E-s16006-b40-early",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "early"
+  },
+  {
+    "job_id": "eval-task-E-s16006-b40-final",
+    "kind": "evaluation",
+    "dependencies": [
+      "training-complete"
+    ],
+    "regime": "E",
+    "seed": 16006,
+    "budget": 40,
+    "checkpoint": "final"
+  },
+  {
+    "job_id": "analysis",
+    "kind": "analysis",
+    "dependencies": [
+      "eval-task-P-s11001-b10-early",
+      "eval-task-P-s11001-b10-final",
+      "eval-task-K-s11001-b10-early",
+      "eval-task-K-s11001-b10-final",
+      "eval-task-D-s11001-b10-early",
+      "eval-task-D-s11001-b10-final",
+      "eval-task-S-s11001-b10-early",
+      "eval-task-S-s11001-b10-final",
+      "eval-task-E-s11001-b10-early",
+      "eval-task-E-s11001-b10-final",
+      "eval-task-P-s12002-b10-early",
+      "eval-task-P-s12002-b10-final",
+      "eval-task-K-s12002-b10-early",
+      "eval-task-K-s12002-b10-final",
+      "eval-task-D-s12002-b10-early",
+      "eval-task-D-s12002-b10-final",
+      "eval-task-S-s12002-b10-early",
+      "eval-task-S-s12002-b10-final",
+      "eval-task-E-s12002-b10-early",
+      "eval-task-E-s12002-b10-final",
+      "eval-task-P-s13003-b10-early",
+      "eval-task-P-s13003-b10-final",
+      "eval-task-K-s13003-b10-early",
+      "eval-task-K-s13003-b10-final",
+      "eval-task-D-s13003-b10-early",
+      "eval-task-D-s13003-b10-final",
+      "eval-task-S-s13003-b10-early",
+      "eval-task-S-s13003-b10-final",
+      "eval-task-E-s13003-b10-early",
+      "eval-task-E-s13003-b10-final",
+      "eval-task-P-s14004-b10-early",
+      "eval-task-P-s14004-b10-final",
+      "eval-task-K-s14004-b10-early",
+      "eval-task-K-s14004-b10-final",
+      "eval-task-D-s14004-b10-early",
+      "eval-task-D-s14004-b10-final",
+      "eval-task-S-s14004-b10-early",
+      "eval-task-S-s14004-b10-final",
+      "eval-task-E-s14004-b10-early",
+      "eval-task-E-s14004-b10-final",
+      "eval-task-P-s15005-b10-early",
+      "eval-task-P-s15005-b10-final",
+      "eval-task-K-s15005-b10-early",
+      "eval-task-K-s15005-b10-final",
+      "eval-task-D-s15005-b10-early",
+      "eval-task-D-s15005-b10-final",
+      "eval-task-S-s15005-b10-early",
+      "eval-task-S-s15005-b10-final",
+      "eval-task-E-s15005-b10-early",
+      "eval-task-E-s15005-b10-final",
+      "eval-task-P-s16006-b10-early",
+      "eval-task-P-s16006-b10-final",
+      "eval-task-K-s16006-b10-early",
+      "eval-task-K-s16006-b10-final",
+      "eval-task-D-s16006-b10-early",
+      "eval-task-D-s16006-b10-final",
+      "eval-task-S-s16006-b10-early",
+      "eval-task-S-s16006-b10-final",
+      "eval-task-E-s16006-b10-early",
+      "eval-task-E-s16006-b10-final",
+      "eval-task-P-s11001-b40-early",
+      "eval-task-P-s11001-b40-final",
+      "eval-task-K-s11001-b40-early",
+      "eval-task-K-s11001-b40-final",
+      "eval-task-D-s11001-b40-early",
+      "eval-task-D-s11001-b40-final",
+      "eval-task-S-s11001-b40-early",
+      "eval-task-S-s11001-b40-final",
+      "eval-task-E-s11001-b40-early",
+      "eval-task-E-s11001-b40-final",
+      "eval-task-P-s12002-b40-early",
+      "eval-task-P-s12002-b40-final",
+      "eval-task-K-s12002-b40-early",
+      "eval-task-K-s12002-b40-final",
+      "eval-task-D-s12002-b40-early",
+      "eval-task-D-s12002-b40-final",
+      "eval-task-S-s12002-b40-early",
+      "eval-task-S-s12002-b40-final",
+      "eval-task-E-s12002-b40-early",
+      "eval-task-E-s12002-b40-final",
+      "eval-task-P-s13003-b40-early",
+      "eval-task-P-s13003-b40-final",
+      "eval-task-K-s13003-b40-early",
+      "eval-task-K-s13003-b40-final",
+      "eval-task-D-s13003-b40-early",
+      "eval-task-D-s13003-b40-final",
+      "eval-task-S-s13003-b40-early",
+      "eval-task-S-s13003-b40-final",
+      "eval-task-E-s13003-b40-early",
+      "eval-task-E-s13003-b40-final",
+      "eval-task-P-s14004-b40-early",
+      "eval-task-P-s14004-b40-final",
+      "eval-task-K-s14004-b40-early",
+      "eval-task-K-s14004-b40-final",
+      "eval-task-D-s14004-b40-early",
+      "eval-task-D-s14004-b40-final",
+      "eval-task-S-s14004-b40-early",
+      "eval-task-S-s14004-b40-final",
+      "eval-task-E-s14004-b40-early",
+      "eval-task-E-s14004-b40-final",
+      "eval-task-P-s15005-b40-early",
+      "eval-task-P-s15005-b40-final",
+      "eval-task-K-s15005-b40-early",
+      "eval-task-K-s15005-b40-final",
+      "eval-task-D-s15005-b40-early",
+      "eval-task-D-s15005-b40-final",
+      "eval-task-S-s15005-b40-early",
+      "eval-task-S-s15005-b40-final",
+      "eval-task-E-s15005-b40-early",
+      "eval-task-E-s15005-b40-final",
+      "eval-task-P-s16006-b40-early",
+      "eval-task-P-s16006-b40-final",
+      "eval-task-K-s16006-b40-early",
+      "eval-task-K-s16006-b40-final",
+      "eval-task-D-s16006-b40-early",
+      "eval-task-D-s16006-b40-final",
+      "eval-task-S-s16006-b40-early",
+      "eval-task-S-s16006-b40-final",
+      "eval-task-E-s16006-b40-early",
+      "eval-task-E-s16006-b40-final",
+      "acquisition-K-s11001",
+      "acquisition-D-s11001",
+      "acquisition-P-s11001",
+      "acquisition-K-s12002",
+      "acquisition-D-s12002",
+      "acquisition-P-s12002",
+      "acquisition-K-s13003",
+      "acquisition-D-s13003",
+      "acquisition-P-s13003",
+      "acquisition-K-s14004",
+      "acquisition-D-s14004",
+      "acquisition-P-s14004",
+      "acquisition-K-s15005",
+      "acquisition-D-s15005",
+      "acquisition-P-s15005",
+      "acquisition-K-s16006",
+      "acquisition-D-s16006",
+      "acquisition-P-s16006"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  },
+  {
+    "job_id": "evidence",
+    "kind": "package",
+    "dependencies": [
+      "analysis"
+    ],
+    "regime": null,
+    "seed": null,
+    "budget": null,
+    "checkpoint": null
+  }
+]

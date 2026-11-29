@@ -1,7 +1,8 @@
 {
-  "status": "paused_pending_author_storage_plan_review",
+  "status": "storage_approved_preparation_resumed_production_paused",
   "production_launched": false,
   "native_training_updates": 0,
-  "scope": "storage optimization and validation only",
-  "full_stage2_orchestrator": "not yet implemented in interrupted preparation session"
+  "scope": "Full Stage 2 preparation; bounded engineering validation authorized",
+  "full_stage2_orchestrator": "implementation under validation",
+  "storage_plan_reviewed": true
 }
