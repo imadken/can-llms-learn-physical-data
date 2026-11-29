@@ -1,8 +1,21 @@
 import json
+from datetime import UTC, datetime
 
 import pytest
 
 from effect_pretraining.resources import BudgetExpired, accelerator_job, read_budget
+
+
+@pytest.fixture(autouse=True)
+def pilot_test_clock(monkeypatch):
+    class PilotDatetime(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            fixed = datetime(2026, 11, 21, 12, tzinfo=UTC)
+            return fixed.astimezone(tz) if tz is not None else fixed.replace(tzinfo=None)
+
+    # These exercise historical Stage 1 accounting, whose real cutoff stays immutable.
+    monkeypatch.setattr("effect_pretraining.resources.datetime", PilotDatetime)
 
 
 def test_nested_phases_count_one_continuous_reservation(tmp_path):

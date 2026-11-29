@@ -1,0 +1,22 @@
+{
+  "version": "stage2-storage-v1",
+  "policy": {
+    "active_jobs": 1,
+    "recovery_slots": 2,
+    "minimum_free_local_bytes": 10737418240,
+    "additional_working_limit_bytes": 34359738368,
+    "minimum_free_nas_bytes": 10737418240,
+    "numerical_dataset_allowance_bytes": 2147483648,
+    "milestone_output_allowance_bytes": 1073741824,
+    "log_allowance_bytes": 1073741824
+  },
+  "mount": {
+    "mount_point": "/mnt/Sirius",
+    "source": "//10.12.20.200/Sirius",
+    "filesystem": "cifs"
+  },
+  "archive_root": "/mnt/Sirius/PGX/projects/can-llms-learn-physical-data",
+  "local_state_root": "artifacts/stage2-storage",
+  "production_reviewed": false,
+  "shared_assets_manifest": "audit/stage2/shared_assets.json"
+}

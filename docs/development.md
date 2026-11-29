@@ -97,3 +97,75 @@ would create an uncommitted command record during the clean-result check. The bu
 records committed code/results revisions and full-artifact hashes, includes the five
 fixed replay examples, and receives an external SHA256 file. Unrelated worktree files
 are preserved. No remote push is part of this workflow.
+
+## Stage 2 tiered storage
+
+Storage preparation is separate from production authorization. The operational policy
+is `configs/stage2_storage.json`; `production_reviewed` remains false. The interrupted
+Stage 2 collection/training controller is not yet complete. None of the storage
+commands starts training, collection, or confirmatory evaluation.
+
+`scripts/stage2.py` reuses the pinned interpreter, official native sources, and OSMesa
+settings while keeping new state under `artifacts/stage2-storage` and `audit/stage2`.
+Do not use the Stage 1 command logger to add new preparation records to old evidence.
+
+The actual NAS is the CIFS mount `/mnt/Sirius`, source `//10.12.20.200/Sirius`.
+The dedicated namespace is `/mnt/Sirius/PGX/projects/can-llms-learn-physical-data`.
+`MountGuard` checks the live mount table, source, filesystem and device, and uses
+directory-bound file descriptors. An unmounted NAS cannot silently become a local
+mountpoint-directory destination. The access grant uses the `labuser` group. Sessions
+started before that grant must refresh their group membership; for this session use:
+
+```bash
+sg labuser -c 'python3 scripts/stage2.py storage-bind --mount /mnt/Sirius --archive-root /mnt/Sirius/PGX/projects/can-llms-learn-physical-data'
+python3 scripts/stage2.py storage-audit
+python3 scripts/stage2.py storage-migrate
+sg labuser -c 'python3 scripts/stage2.py storage-migrate --apply'
+python3 scripts/stage2.py storage-test --all
+python3 scripts/stage2.py storage-dry-run
+```
+
+The migration command permits only this project's completed Stage 1 checkpoints and
+review bundle, checks their historical SHA256 manifest and current usage, and never
+migrates another repository's data. Other repositories and model caches appear only
+in the candidate report. Source files remain intact until a temporary NAS copy is
+fsynced, size/hash verified, finalized, and registered both locally and on the NAS.
+Original paths then become exact-byte compatibility symlinks. Retrying an interrupted
+command is idempotent. The registry is
+`artifacts/stage2-storage/archive_registry.json`; its independent NAS records support
+`TieredStore.recover_registry()` if local metadata is lost.
+
+`CheckpointRepository` has two formats. Scientific checkpoints contain exact original
+precision trainable parameters, architecture/base references, progress, digests and
+provenance. They exclude optimizer state and the unchanged frozen backbone. Active
+resumable checkpoints contain those parameters plus complete optimizer, scheduler,
+Python/NumPy/CPU/CUDA RNG and progress state. Only two verified rolling recovery
+slots remain for the active job, with capacity reserved for the next atomic write.
+Superseding an older rolling slot does not remove any required scientific checkpoint.
+
+Numerical scientific weights at 1,000/2,500/5,000 updates and downstream early/final
+weights are always retained. On job completion, final resumable state is archived as
+an immutable two-object bundle: the already archived final scientific weights and
+the optimizer/scheduler/RNG state. Both parts are checksum-bound and verified before
+local full-state copies are removed. This avoids storing the final weights twice.
+`final_payload()` reconstructs the complete state, and `restore_payload()` restores it.
+Earlier numerical weights supply downstream transfer directly through an in-memory
+key selection; no separate persistent copy of each numerical export is needed.
+
+`TieredStore.local()` verifies and stages archived data on SSD, leases the staging
+copy, and removes it only after the persistent copy is verified. Models and the
+shared demonstration datasets stay local and read-only through their existing native
+loaders. `SharedAssets` records one immutable source per asset; changing an asset
+causes checksum validation to fail. No per-regime demonstration or VLM copies are made.
+
+`StorageAwareManager` admits one worker, accounts for existing files, next atomic writes,
+staging and reserves, and drains pending completed-job archival before another job.
+A NAS failure leaves the newest local recovery state; a different job cannot bypass
+pending recovery. Completed milestone evidence is bundled losslessly to reduce NAS
+small-file traffic. Analysis JSON stays local. Raw files are evicted only after the
+milestone and its consumers are complete; `staged_milestone()` restores them on demand.
+The production controller must use these worker/checkpoint hooks when preparation resumes.
+
+The measured storage report and current review gate are in `audit/stage2/STORAGE_REPORT.md`
+and `audit/stage2/storage_gate.json`. A storage dry run verifies the unchanged workload,
+not authorization to execute it.
