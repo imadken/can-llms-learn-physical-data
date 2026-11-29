@@ -47,7 +47,13 @@ def paired_update(
 
 
 class DemonstrationSampler:
-    def __init__(self, manifest: Path, coordinates: NumericalCoordinates, split: str = "train"):
+    def __init__(
+        self,
+        manifest: Path,
+        coordinates: NumericalCoordinates,
+        split: str = "train",
+        budget: int | None = None,
+    ):
         self.manifest = json.loads(manifest.read_text())
         if len(self.manifest) != 10:
             raise ValueError("The baseline requires all ten tasks")
@@ -58,7 +64,7 @@ class DemonstrationSampler:
             windows = [
                 (item["trajectory_id"], offset)
                 for item in record["selected_trajectories"]
-                if item["split"] == split
+                if item["split"] == split and (budget is None or budget in item.get("budgets", []))
                 for offset in range(item["complete_window_count"])
             ]
             if not windows:

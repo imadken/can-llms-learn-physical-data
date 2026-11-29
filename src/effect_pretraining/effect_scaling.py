@@ -27,15 +27,19 @@ class EffectTransform(BaseModel):
 
 
 def fit_effect_transform(
-    nominal_effects: NDArray, window_ids: Sequence[tuple[int, int]]
+    nominal_effects: NDArray,
+    window_ids: Sequence[tuple[int, int]],
+    *,
+    training_episode_ids: Sequence[int] | None = None,
 ) -> EffectTransform:
     effects = np.asarray(nominal_effects, dtype="<f8")
     if effects.shape != (len(window_ids), 6) or not len(window_ids):
         raise ValueError("Every complete training window needs exactly one six-dimensional effect")
     if not np.isfinite(effects).all():
         raise ValueError("Non-finite nominal effects are a correctness fault")
+    permitted = set(range(80) if training_episode_ids is None else training_episode_ids)
     if list(window_ids) != sorted(set(window_ids)) or any(
-        not 0 <= ep <= 79 for ep, _ in window_ids
+        ep not in permitted for ep, _ in window_ids
     ):
         raise ValueError("Only distinct canonical TRAIN episode/start-offset pairs are allowed")
     mean, std = effects.mean(axis=0), effects.std(axis=0, ddof=0)
