@@ -1,4 +1,4 @@
-# RSS 2027 Stage 1 manuscript, revision v5.6
+# RSS 2027 Stage 1 manuscript, revision v5.7
 
 **What Transfers from Effect-Conditioned Action Pretraining to Vision-Language-Action Policies?**
 
@@ -29,6 +29,6 @@ The current official-class build has **six pages: five content pages and one ref
 
 ## Final production check
 
-The v5.6 release was built with the pinned official class and checked page by page. It has five content pages followed by exactly one reference page, resolved citations and cross-references, no overfull boxes or clipped content, readable figure labels, anonymous PDF metadata, and only embedded Type 1 fonts. Figure 2 lettering is outlined as vector paths in the publication PDF; the PowerPoint and SVG remain editable. Recheck the export after any subsequent edit.
+The v5.7 release was built with the pinned official class and checked page by page. It has five content pages followed by exactly one reference page, resolved citations and cross-references, no overfull boxes or clipped content, readable figure labels, anonymous PDF metadata, and only embedded Type 1 fonts. Figure 2 lettering is outlined as vector paths in the publication PDF; the PowerPoint and SVG remain editable. Recheck the export after any subsequent edit.
 
 Author walkthroughs, if included outside the paper directory, are teaching material rather than part of the anonymous submission.
